@@ -1,0 +1,15 @@
+# macOS and Windows file manager metadata
+.DS_Store
+._*
+Thumbs.db
+
+# Local editor state
+.idea/workspace.xml
+.idea/shelf/
+*.swp
+*.swo
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local

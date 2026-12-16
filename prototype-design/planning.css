@@ -1,0 +1,61 @@
+/* 今日训练以任务为主，只有排期变化时才显示说明。 */
+.planReason {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:2px 12px;
+  padding:10px 14px;
+  color:#365954;
+  font-size:var(--small);
+  line-height:1.65;
+  border-radius:12px;
+  background:#f1f8f6;
+}
+.planReason > span {flex:1 1 210px}
+.planReason .link {min-height:44px}
+.assessmentQueue {
+  margin-top:6px;
+  padding:6px 0 4px;
+  border-top:1px solid var(--line);
+}
+.assessmentQueue summary {font-size:15px;min-height:44px}
+.assessmentQueue summary > span {
+  float:right;
+  color:var(--teal);
+  font-weight:500;
+  font-size:var(--small);
+}
+.queueRow {
+  display:flex;
+  width:100%;
+  text-align:left;
+  align-items:center;
+  gap:10px;
+  padding:10px 0;
+  min-height:52px;
+  font-size:15px;
+  font-weight:500;
+  overflow-wrap:anywhere;
+  --od-icon-size:17px;
+}
+.queueRow .od-icon {color:var(--teal)}
+.queueRow > small {width:68px; flex:none}
+.queueRow + .queueRow {border-top:1px solid var(--line)}
+.assessmentQueue p {margin-bottom:4px}
+.guideWeek .daySummary {text-align:left;width:100%;font-weight:400}
+.guideWeek .daySummary>small {font-variant-numeric:tabular-nums}
+.guideWeek .daySummary>small:only-of-type:not(:has(+svg)) {padding-right:28px}
+.guideWeek .daySummary .od-icon {color:var(--teal);--od-icon-size:16px}
+@media(max-width:520px){
+ .planReason{padding:10px 12px}
+ .queueRow{gap:6px;font-size:14px}
+ .queueRow > small {width:56px;font-size:12px}
+ .queueRow .chip {font-size:12px;padding:4px 8px}
+ .guideWeek .daySummary>small:only-of-type:not(:has(+svg)) {padding-right:20px}
+ .guideWeek .daySummary {gap:6px}
+ .guideWeek .daySummary .od-icon {flex:none;--od-icon-size:14px}
+ .guideWeek .daySummary>span:first-child {width:50px}
+}
+
+.dayReport{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding-block:var(--inset)}
+.dayReport h2{margin-top:4px}

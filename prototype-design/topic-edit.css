@@ -1,0 +1,113 @@
+.topicList {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+}
+.topicCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.topicCard > .topicHeading, .pageTitle.topicHeading {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+.topicHeading .chip { flex: none; }
+.topicHeading :is(h1,h2) { min-width: 0; }
+.topicCard .topicMeta { margin-top: auto; }
+.topicPeriod { display: flex; flex-wrap: wrap; gap: 2px 16px; }
+.topicPeriod span { font-variant-numeric: tabular-nums; }
+.actions.topicActions {
+  margin-top: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.topicActions .quiet { margin-left: auto; min-width: 44px; }
+.topicContext { display: grid; gap: 6px; }
+.topicContext > small { font-weight: 600; }
+@media (min-width: 900px) {
+  .topicList:has(> :nth-child(2)) { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 430px) {
+  .topicToolbar { gap: 6px; }
+  .topicToolbar .tab { padding-inline: 9px; }
+  .topicToolbar .primary { padding-inline: 12px; }
+  .topicActions :is(.btn,.primary) { padding-inline: 10px; }
+}
+@media (max-width: 359px) {
+  .topicToolbar .primary .od-icon { display: none; }
+  .topicActions { gap: 6px; }
+  .topicActions .btn .od-icon { display: none; }
+}
+
+dialog:has(.topicEditor) { scroll-padding-block: 76px 110px; }
+
+.topicEditor label,
+.topicPriority {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.topicDates {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px 14px;
+  align-items: start;
+}
+
+.topicDates > small,
+.topicBudgets {
+  grid-column: 1 / -1;
+}
+
+.topicBudgets {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.topicBudgets .tab {
+  min-height: 44px;
+  padding-inline: 0;
+  font-size: 14px;
+}
+
+.topicPriority {
+  display: grid;
+  gap: 6px;
+}
+
+.topicEditor #tgoals { min-height: 120px; }
+.topicEditor select { text-overflow: ellipsis; }
+.topicEditor [aria-invalid="true"] {
+  border-color: var(--red);
+  background: #fff9f8;
+}
+
+.topicFormFoot .actions { margin: 0; }
+.topicFormFoot .quiet { min-width: 44px; margin-right: auto; }
+.topicFormFoot .error:not(:empty) { margin-bottom: 8px; }
+.topicReview .summary p { margin-top: 4px; font-size: var(--small); }
+
+.topicChange {
+  display: grid;
+  gap: 4px;
+  padding-block: 12px;
+  overflow-wrap: anywhere;
+}
+
+.topicChange + .topicChange { border-top: 1px solid var(--line); }
+.topicChange > small { color: var(--teal); font-weight: 600; }
+.topicChange > div { white-space: pre-wrap; }
+.topicChange b { font-weight: 600; }
+.topicChange .muted { font-size: var(--small); }
+.topicChanges .topicChange:first-child { padding-top: 0; }
+.topicChanges .topicChange:last-child { padding-bottom: 0; }
+.guideWeek:has(.topicChanges) { overflow-wrap: anywhere; }
+
+@media (max-width: 460px) {
+  .topicDates { grid-template-columns: minmax(0, 1fr); }
+  .topicDates .topicBudgets { grid-row: 2; }
+  .topicFormFoot .actions > button { padding-inline: 10px; font-size: 15px; }
+  .topicFormFoot .actions > .quiet { padding-inline: 0; }
+}

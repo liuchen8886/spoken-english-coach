@@ -1,0 +1,84 @@
+.progress-page .panel>.spread:first-child{flex-wrap:wrap}
+.progress-page .panel .empty{padding-block:24px}
+.progress-page .line .od-field{overflow-wrap:anywhere}
+.progress-history .line{padding-block:14px}
+.progress-history .line:last-child{padding-bottom:4px}
+.progress-page .period-point small {white-space:nowrap}
+.progress-page .period-point {min-width:0;grid-template-columns:minmax(0,1fr)}
+.progress-page .progress-level{font-variant-numeric:tabular-nums}
+.progress-page h3,.progress-page b,.progress-day b{overflow-wrap:anywhere}
+.progress-day {padding:14px 0}
+.progress-day+.progress-day {border-top:1px solid var(--line)}
+.progress-day .line,.progress-breakdown .line {padding:12px 0}
+.progress-day .line .ico,.progress-breakdown .ico {width:38px;height:38px;border-radius:10px;--od-icon-size:19px}
+.progress-breakdown {border-top:1px solid var(--line)}
+.period-chart {
+ display:flex;
+ background:repeating-linear-gradient(to top,var(--line) 0 1px,transparent 1px 25%);
+ background-size:100% 140px;
+ background-position:0 28px;
+ background-repeat:no-repeat;
+}
+.period-point {
+ flex:1;
+ display:grid;
+ grid-template-rows:140px auto;
+ gap:7px;
+ padding:28px 0 4px;
+ border-radius:8px;
+ justify-items:center;
+}
+.period-point small {font-size:13px;font-variant-numeric:tabular-nums}
+.period-plot {align-self:stretch;display:flex;align-items:end;width:min(56%,32px)}
+.period-column {flex:1;min-height:2px;background:#77cdbb;position:relative;border-radius:6px 6px 0 0}
+.period-column b {position:absolute;bottom:100%;width:max-content;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:14px;text-align:center;font-weight:600}
+.period-point:last-child .period-column {background:var(--teal)}
+.period-point:hover,.period-point:focus-visible {background:#0085740c}
+.period-point:hover .period-column,.period-point:focus-visible .period-column {background:var(--deep)}
+.progress-level {
+ display:grid;
+ grid-template-columns:5em minmax(0,1fr) 2.2em 16px;
+ gap:10px;
+ align-items:center;
+ width:100%;
+ font-size:15px;
+ text-align:left;
+ min-height:44px;
+ --od-icon-size:16px;
+ color:var(--teal);
+}
+.progress-level .bar{height:9px}
+.progress-level b{text-align:right;color:var(--text)}
+.progress-level.zero,.progress-level.zero b{color:var(--muted)}
+button.progress-level:hover{background:#f3f8f7}
+.progress-changes {
+ border-top:1px solid var(--line);
+ padding-top:14px;
+}
+.progress-changes>p{margin-top:8px}
+.progress-changes .report-fold:last-child:not([open])>summary{padding-bottom:0}
+.progress-move{padding:10px 0}
+.progress-move+.progress-move{border-top:1px solid var(--line)}
+.progress-move .answer{margin-top:10px}
+.progress-move .answer p{font-size:15px}
+.progress-challenges article>h3{margin-bottom:6px}
+.progress-challenges article+article{border-top:1px solid var(--line);padding-top:16px}
+.progress-challenges .answer{margin-top:12px;padding:14px 16px 6px}
+.progress-challenges .answer p{font-size:16px;line-height:1.5}
+.progress-challenges .answer p span{display:block;font-size:14px;color:var(--muted);margin-bottom:8px}
+.progress-challenges .report-fold>summary{font-size:15px;color:var(--teal)}
+.progress-challenges .report-fold:not([open])>summary{padding-bottom:0}
+@media(max-width:767px){
+ .period-chart{background-size:100% 98px;margin-inline:-6px}
+ .period-point{grid-template-rows:98px auto}
+ .period-point small{font-size:12px}
+ .period-column b{font-size:13px}
+ .progress-level{grid-template-columns:5em minmax(0,1fr) 1.8em 16px;gap:6px;font-size:14px}
+ .progress-breakdown .line b{font-size:15px}
+ .progress-day .line>.ico{display:none}
+}
+@media(max-width:360px){
+ .progress-page .tab{padding-inline:10px}
+ .period-point small{font-size:11px}
+ .period-chart{margin-inline:-10px}
+}

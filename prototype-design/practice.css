@@ -1,0 +1,123 @@
+.exampleGroup {margin:22px 0 6px;color:var(--teal);font-size:15px}
+.practicePage .practiceMain{padding-block:0;gap:15px;grid-template-columns:minmax(0,1fr)}
+.practiceMain .actions:empty{display:none}
+.practiceMain .answer,.practiceMain .summary{width:100%;text-align:left;padding:16px 20px}
+.practiceMain .bars{height:40px}
+.practiceMain .recButton{margin:0}
+.practiceMain small,.practiceTrack small{line-height:1.6}
+.practiceMain .big{margin-top:6px}
+.practicePresets{display:flex;flex-wrap:wrap;align-items:start;justify-content:center;column-gap:12px;width:100%}
+.practicePresets summary{color:var(--muted);font-size:14px;font-weight:500}
+.practicePresets .link{font-size:14px}
+.practicePresets details[open]{flex-basis:100%}
+.practicePresets .tags{justify-content:center}
+.practiceTrack{padding:16px 20px;background:white;border:1px solid var(--line);border-radius:var(--radius)}
+.panel .practiceTrack{background:var(--paper);border-color:transparent}
+.practiceTrack p,.practiceResult p{font-size:15px;line-height:1.65}
+.practiceTrack p{color:#556a70}
+.practiceSteps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.practiceSteps span{display:flex;gap:5px;align-items:center;justify-content:center;border-radius:9px;min-height:40px;font-size:14px;background:#f1f5f6;color:#50666e}
+.practiceSteps .met{background:var(--mint);color:var(--deep);--od-icon-size:16px}
+.practiceResult{display:grid;gap:10px}
+.practiceResult dl{display:grid;margin:0;border-top:1px solid var(--line)}
+.practiceResult dl div{display:flex;gap:8px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;justify-content:space-between}
+.practiceResult dt{color:var(--muted);flex:none}
+.practiceResult dd{margin:0;font-weight:550;text-align:right}
+.cueSteps{width:min(100%,510px);background:#f2f7f6;border-radius:14px;padding:16px}
+.cueSteps .cueLabels{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.cueLabels span{color:var(--muted);font-size:13px;border-top:4px solid #dbe6e6;padding-top:8px}
+.cueLabels .active{border-color:var(--teal);color:var(--teal);font-weight:600}
+.cueSteps p{font-weight:600;margin:6px 0}
+.cueSteps small{display:block;margin-top:6px;font-size:13px}
+.practicePage>button.quiet{justify-self:center}
+@media(max-width:500px){
+ .practicePage .practiceMain{gap:12px}
+ .practiceTrack{padding:14px}
+ .practiceSteps{gap:6px}
+ .practiceSteps span{font-size:13px;gap:3px}
+ .cueSteps{padding:12px 8px}
+ .practiceTrack p,.practiceResult p{font-size:14px}
+ .practiceResult dl div{font-size:14px}
+ .practicePresets{column-gap:8px}
+}
+@media(max-width:374px){
+ .practiceSteps span{font-size:12px}
+ .practiceSteps .od-icon{display:none}
+ .cueLabels span{font-size:12px}
+}
+
+.practicePage .practiceMain .big{font-size:clamp(21px,2.3vw,29px);line-height:1.38;letter-spacing:-.3px}
+.practicePage .practiceMain .cueSteps .big{font-size:21px}
+.practicePage .practiceMain .recButton.recording ~ .practicePresets,
+.practicePage .practiceMain .recButton.recording ~ .actions{display:none}
+.practiceTrack .practiceSteps{font-variant-numeric:tabular-nums}
+.brief .cueIntro{display:grid;justify-items:start;gap:10px;padding:16px 18px}
+.brief .cueIntro p{font-size:15px}
+.cueSteps .cueLabels span{padding-block:6px;border-radius:4px 4px 8px 8px}
+.cueSteps .cueLabels [aria-current="step"]{background:var(--mint);color:var(--deep);font-weight:650;box-shadow:inset 0 0 0 1px var(--teal)}
+
+.dateExamples{
+ display:flex;
+ align-items:center;
+ gap:6px;
+ padding:5px;
+ border-radius:14px;
+ background:#e7f0f2;
+}
+.dateExamples b{margin-inline:10px auto;color:#3c5962;font-size:14px}
+.dateExamples .tab{padding:8px 14px;font-size:14px;white-space:nowrap}
+.dateExamples .tab.on{background:white;box-shadow:0 1px 4px #06483f14}
+.reviewDates{padding:16px 18px;background:#f1f8f6;border-radius:14px;max-width:540px;box-sizing:border-box}
+.datePrimary,.dateExtra{display:grid;align-items:center;gap:4px 12px}
+.datePrimary{grid-template-columns:auto 1fr auto;color:var(--deep)}
+.datePrimary .ico{background:#d9f1ea;width:40px;height:40px;border-radius:12px;--od-icon-size:20px}
+.dateValue{text-align:right;font-variant-numeric:tabular-nums}
+.datePrimary time{font-size:19px;font-weight:650}
+.reviewDates small{display:block;line-height:1.55}
+.dateExtra{grid-template-columns:1fr auto;margin-top:14px;padding-top:12px;border-top:1px solid #d5e7e2;font-size:15px;color:#495e63}
+.dateExtra .chip{margin-left:8px;font-size:12px;padding:2px 8px;background:#e2ecea;color:#405958}
+.dateExtra>small{grid-column:1/-1}
+@media(max-width:500px){
+ .reviewDates{padding:14px}
+ .datePrimary{column-gap:9px}
+ .datePrimary b,.dateExtra{font-size:14px}
+ .datePrimary time{font-size:17px}
+ .dateExamples .tab{padding-inline:10px}
+}
+@media(max-width:374px){
+ .datePrimary{grid-template-columns:1fr auto}
+ .datePrimary .ico{display:none}
+ .dateExamples .tab{padding-inline:7px;font-size:13px}
+ .dateExamples b{margin-left:5px}
+}
+
+.practicePage .panel,.practiceReview .panel{padding:var(--pad)}
+.practicePresets summary{padding:10px 4px}
+.practiceReview .summary,.practiceReview .reviewDates{padding:var(--inset)}
+.practiceReview .reviewDates{max-width:none}
+.practiceReview .panel>.spread{flex-wrap:wrap}
+.practiceReview .panel>.spread>h2{flex:1 1 144px}
+.practiceReview .panel .practiceTrack{border-radius:14px}
+.practiceReview .practiceResult p{font-size:var(--base)}
+.practicePage .tags,.practiceReview>.tags{row-gap:10px}
+.practicePage .practiceMain h2{line-height:1.5}
+.practicePage .practiceMain .recButton:focus-visible{outline-offset:5px}
+
+/* 操作紧跟当前情境的完成条件。题干、原话与详细判定保留在同页。 */
+.practiceDecision{border-bottom:1px solid var(--line);padding-bottom:var(--inset)}
+.practiceDecision .practiceTrack{background:#f2f8f6}
+.practiceDecision .practiceTrack+small{margin-top:-4px}
+.practiceActions>button{flex-shrink:0}
+.practiceActions>.link{padding-inline:6px}
+.practiceReview .referenceMatch{color:#45655e;margin-top:-6px}
+.planReason.trainingLink{justify-content:space-between;margin-top:8px;padding:6px 12px;gap:4px}
+.trainingLink>span{flex:1 1 150px}
+@media(max-width:480px){
+ .practiceActions:has([data-do=variant]) .btn[data-do="nav:today"]{border:0;padding-inline:4px;font-size:14px;color:var(--muted)}
+ .practiceActions .btn,.practiceActions .primary{padding-inline:12px}
+ .practiceDecision .practiceActions:has([data-do=variant]){gap:6px}
+}
+
+.practicedToday{margin-top:10px}
+.practiceReview .panel .checkTranscript{font-size:15px;color:#82450f;background:#fff4e5;padding:12px 14px;border-radius:12px}
+.practiceReview .answer .primary{font-size:14px;padding-inline:12px}

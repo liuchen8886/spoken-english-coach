@@ -1,0 +1,76 @@
+.hero .row:has(.topicHint) {
+  gap: 22px;
+}
+
+.hero [aria-describedby="topicHintText"] {
+  box-shadow: 0 0 0 3px var(--deep), 0 0 0 5px #72f3ce, 0 0 0 10px #70edce24;
+}
+
+.hero [aria-describedby="topicHintText"]:focus-visible {
+  outline-color: white;
+  outline-offset: 7px;
+}
+
+.topicHint {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  padding-left: 16px;
+  gap: 4px;
+  border-radius: 12px;
+  background: #c4f9e8;
+  color: var(--deep);
+  font-size: 15px;
+  font-weight: 550;
+  box-shadow: 0 4px 14px #00282124;
+}
+
+.topicHint::before {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  left: -6px;
+  top: calc(50% - 7px);
+  transform: rotate(45deg);
+  border-radius: 2px;
+  background: inherit;
+}
+
+.topicHint .circle {
+  color: var(--deep);
+  --od-icon-size: 18px;
+}
+
+@media (hover:hover) {
+  .topicHint .circle:hover {
+    background: #06494012;
+  }
+}
+
+@media (max-width: 559px) {
+  .hero .row:has(.topicHint) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .topicHint {
+    font-size: 14px;
+  }
+
+  .topicHint::before {
+    left: 57px;
+    top: -6px;
+  }
+}
+
+/* 旧版专题详情中的每周安排 */
+.guideWeek{border-bottom:1px solid var(--line);padding:4px 0}
+.guideWeek summary{font-size:16px}
+.daySummary{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px;font-size:14px;border-top:1px solid var(--line)}
+.daySummary b{display:block;font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.daySummary small{font-size:13px}.daySummary>span:first-child{width:54px;flex:none;color:var(--muted)}
+.daySummary.highlight b{color:var(--teal)}
+.guideWeek .daySummary>small{white-space:nowrap}
+@media(max-width:767px){.daySummary{gap:8px}}

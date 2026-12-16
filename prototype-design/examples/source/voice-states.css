@@ -1,0 +1,261 @@
+/* 情境说明页沿用主页面标题，英文信息按角色、场景、目标和时限分组。 */
+.voice-brief { width:100%; }
+.voice-brief .panel { padding:var(--pad); gap:clamp(16px,2vw,24px) }
+.voice-brief .panel h2 { font-size:clamp(21px,1.8vw,25px); letter-spacing:-.02em }
+.voice-brief .panel h3 { margin-bottom:4px; color:var(--teal); font-size:13px }
+.voice-brief .panel p { line-height:1.55; text-wrap:wrap }
+.voice-brief .summary { padding:16px 20px }
+.voice-roles { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+.voice-actions .link { padding-inline:8px }
+.voice-brief #micError:empty { display:none }
+.voice-brief #micError:not(:empty) { background:#fff1ef; padding:12px 16px; border-radius:12px }
+@media(max-width:767px) {
+ .voice-brief .voice-roles p { font-size:15px }
+ .voice-brief .panel { gap:14px }
+ .voice-brief .panel .summary { padding:12px 14px }
+ .voice-brief .panel .voice-conditions { margin-top:10px; padding-top:8px }
+ .voice-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:4px }
+ .voice-actions .link { grid-column:1/-1; justify-self:center }
+ .voice-actions .btn,.voice-actions .primary { padding-inline:6px }
+}
+@media(max-width:359px) {
+ .voice-roles { grid-template-columns:minmax(0,1fr); gap:10px }
+ .voice-roles > div { display:grid; grid-template-columns:100px minmax(0,1fr); gap:8px; align-items:baseline }
+ .voice-brief .voice-roles h3 { font-size:12px; letter-spacing:0 }
+}
+.voice-time {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ gap: 6px 16px;
+ color: var(--muted);
+ font-size: 15px;
+}
+.voice-time b { margin-left: 4px; white-space: nowrap; color: var(--text) }
+.voice-examples {
+ border-top: 1px solid var(--line);
+ color: var(--muted);
+ font-size: 14px;
+}
+.voice-examples .tags { margin-top: 12px }
+.brief .small { font-size: var(--small) }
+.brief .tags button, .voice-examples button { white-space: normal }
+.voice-feedback .panel > .spread, .voice-meta { flex-wrap: wrap }
+.voice-meta { color: var(--muted); font-size: var(--small); gap: 4px 16px }
+.voice-meta b { color: var(--text) }
+.voice-overview {
+ display: grid;
+ grid-template-columns: minmax(0,1fr) minmax(0,1.5fr);
+ gap: var(--gap);
+ align-items: start;
+}
+.voice-overview .summary h3 { color: var(--teal); font-size: 15px; margin-bottom: 4px }
+.voice-overview .rate:first-child { padding-top: 0 }
+.voice-overview .rate:last-child { padding-bottom: 0 }
+.voice-overview .summary .tags, .voice-feedback .answer .tags { gap: 4px 16px }
+.voice-feedback .answer, #voicePlayback, #voiceEvidence { scroll-margin-block: 20px 96px }
+.voice-status {
+ padding:12px 16px;
+ background:#fff6e9;
+ border-radius:12px;
+ color:var(--orange);
+ font-size:var(--small);
+}
+.voice-status.resolved { color:var(--deep); background:var(--mint) }
+#reviewNotice[role="alert"] { background:#fff6e9 }
+#reviewNotice[role="alert"] > b { color:var(--orange) }
+#difficultyFeedback .panel > .tags { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) }
+#difficultyFeedback .panel > .tags button { padding-inline:4px }
+.voice-feedback .transferRow {gap:6px;padding-block:12px}
+.voice-feedback .transferRow:first-child{padding-top:0}
+.voice-feedback .transferRow:last-child{padding-bottom:0}
+.voice-feedback .transferOutcome {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px}
+.transferOutcome>.link{grid-area:1/2}
+.transferOutcome>.small{padding-block:10px}
+.transferProof{grid-column:1/-1;grid-row:1;min-width:0}
+.transferProof>summary{width:max-content;max-width:calc(100% - 98px);font-weight:600;font-size:14px;color:var(--teal);padding-block:11px;line-height:1.5}
+.transferProof[open]{padding-bottom:6px}
+.transferProof .stack{--gap:8px}
+@media(max-width:399px){.voice-feedback .transferEffect{font-size:13px;gap:3px 10px}}
+.voice-feedback .transferOutcome .small { line-height:1.7 }
+@media(min-width:400px){.voice-feedback .transferEffect { gap:4px 16px }}
+.voice-feedback .transferEffect span { font-variant-numeric:tabular-nums }
+.voice-feedback .matchQuote { line-height:1.6; overflow-wrap:anywhere }
+.voice-feedback .review { gap:14px }
+.voice-feedback .review .summary .top { margin-top:10px }
+.voice-feedback .summary .english { line-height:1.6 }
+.voice-feedback .voice-overview .rate b { font-size:15px }
+.voice-feedback .voice-overview .rate .small { font-size:15px }
+@media(max-width:767px){
+ .voice-feedback .voice-overview .rate .small { font-size:14px }
+ .voice-feedback .review .summary { padding:14px }
+}
+
+.voice-feedback .review .summary p { margin-top: 6px }
+.call .spread .english { text-align:left; min-width:0 }
+.call > .spread { flex-wrap:nowrap; gap:16px }
+.call .call-controls {
+ display:grid;
+ grid-template-columns:64px minmax(104px,140px) 64px;
+ gap:clamp(12px,4vw,32px);
+ align-items:start;
+}
+.call .call-controls .btn { margin-top:8px; padding-inline:4px; color:white }
+.call .call-controls .circle:hover,.call .call-controls .circle:focus-visible { color:white; box-shadow:0 0 0 3px #ffffff88 }
+.call .call-controls .circle.muted { color:var(--deep) }
+.call #phase { font-weight:550 }
+.call .stack { justify-items:center }
+@media(max-width:767px){
+ .call { padding-block:max(16px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-bottom));gap:20px }
+ .call .call-controls { grid-template-columns:60px minmax(104px,126px) 60px }
+}
+
+.call #remaining { flex: none }
+.call .orb:not(.live) i { transform: scaleY(.16); opacity: .6 }
+@media(max-width:767px) {
+ .voice-time { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 4px 10px }
+ .voice-time .od-icon { grid-row: span 2 }
+ .voice-time span { display: flex; justify-content: space-between; gap: 8px }
+ .voice-overview { grid-template-columns: minmax(0,1fr) }
+ .voice-overview .summary { padding: 16px }
+ .voice-overview .rate { gap: 8px; padding-block: 10px }
+ .voice-feedback .answer { padding: 14px }
+ .voice-feedback .answer .tags { gap: 4px 8px }
+}
+@media(max-height:680px) {
+ .call { padding-block: 12px; gap: 12px }
+ .call .orb { width: 136px; height: 136px; gap: 3px; margin: 20px auto }
+ .call .stack { gap: 12px }
+}
+@media(max-height:470px) {
+ .call { gap:8px; padding-block:8px }
+ .call .stack { gap:6px }
+ .call .stack h1 { font-size:20px }
+ .call .orb { height: 64px; width: 130px; border: 0; box-shadow: none; background: none; margin: 0 auto }
+ .call .orb i { max-height: 52px }
+}
+
+/* 长对话保留相邻发言的阅读顺序。句子与原文同行，仅选中时显示一组操作。 */
+#voicePlayback > summary {min-height:44px; padding:10px 0; font-size:15px; color:var(--teal)}
+#voicePlayback > summary small {float:right; font-weight:400}
+#voicePlayback .transcriptHint {margin:0 0 16px; font-size:var(--small); color:var(--muted)}
+.scriptText {
+ position:relative; margin:0 auto;
+ max-width:880px; padding:20px 0 8px;
+ border-top:1px solid var(--line); color:#23343a;
+}
+.scriptText .scriptLine {
+ position:relative; padding-inline-start:36px; margin:0;
+ font-size:17px; line-height:1.86; text-wrap:wrap;
+ outline:none; scroll-margin-block:96px;
+}
+.scriptLine .turnNo {
+ position:absolute; left:0; top:0;
+ font:500 13px/2.43 "Avenir Next",system-ui,sans-serif;
+ font-variant-numeric:tabular-nums; color:var(--muted);
+}
+.scriptText .scriptLine + .scriptLine {margin-top:4px}
+.scriptText .scriptLine.isMine + .scriptLine:not(.isMine) {margin-top:18px}
+.scriptLine .speaker {
+ font-size:14px; margin-inline-end:6px; color:#405760; font-weight:650;
+ white-space:nowrap;
+}
+.scriptLine.isMine .speaker {color:var(--teal)}
+.spokenSentence {
+ cursor:pointer; border-radius:4px; padding:2px 0;
+ -webkit-box-decoration-break:clone; box-decoration-break:clone;
+ transition:background-color var(--speed);
+ -webkit-tap-highlight-color:transparent;
+}
+@media(hover:hover){.spokenSentence:hover{background:#ecf5f3}}
+.spokenSentence[aria-pressed="true"],.scriptLine:focus .spokenSentence{
+ background:#c6efe3; color:#034e42; box-shadow:0 0 0 2px #c6efe3;
+}
+.spokenSentence:focus-visible {outline:2px solid var(--teal); outline-offset:2px}
+.scriptLine .scriptFlag.verified {color:var(--teal)}
+.scriptLine .unwritten, .scriptLine .scriptFlag {font-size:14px; color:var(--orange)}
+#sentenceTools {
+ position:absolute; z-index:3;
+ width:max-content; max-width:min(360px,calc(100vw - 48px));
+ padding:4px 8px; border-radius:14px;
+ background:var(--deep); color:white;
+ box-shadow:0 6px 22px #062f3e29,0 2px 5px #062f3e1c;
+}
+#sentenceTools::before {
+ position:absolute; top:-6px; left:var(--pointer);
+ content:""; width:13px; height:13px; background:inherit; border-radius:2px;
+ transform:translateX(-50%) rotate(45deg); z-index:-1;
+}
+#sentenceTools.above::before {top:auto; bottom:-6px}
+#sentenceTools .link {
+ flex:1; min-height:44px; color:white; padding:0 10px;
+ border-radius:8px; text-decoration:none; --od-icon-size:16px;
+}
+#sentenceTools .link:hover,#sentenceTools .link:focus-visible {background:#ffffff20}
+.sentenceActions {display:flex; align-items:center; justify-content:center}
+.sentenceActions .link + .link {position:relative}
+.sentenceActions .link + .link::before {
+ content:""; position:absolute; left:0; height:16px; border-left:1px solid #ffffff38;
+}
+.sentenceNote {
+ display:flex; align-items:center; gap:6px; padding:8px;
+ border-top:1px solid #ffffff26; color:#d0e9e4;
+ font-size:13px; overflow-wrap:anywhere;
+}
+.sentenceActions:empty + .sentenceNote {border-top:none}
+.sentenceNote span {max-height:5.8em; overflow:auto}
+#sentenceTools .sentenceNote .link {flex:none; padding:0 4px; color:#bcfff1}
+@media(max-width:767px){
+ #voicePlayback .transcriptHint {font-size:13px; margin-bottom:12px}
+ .scriptText {padding-top:14px}
+ .scriptText .scriptLine {padding-inline-start:0; font-size:16px; line-height:1.84}
+ .scriptLine .turnNo {position:static; margin-right:8px; line-height:1}
+ .scriptLine .speaker {font-size:13px; margin-inline-end:4px}
+ .scriptText .scriptLine.isMine + .scriptLine:not(.isMine) {margin-top:14px}
+ #sentenceTools {padding-inline:5px; max-width:calc(100vw - 46px)}
+ #sentenceTools .link {padding-inline:7px; font-size:14px; gap:4px}
+}
+@media(max-width:359px){
+ #sentenceTools .link {font-size:13px; padding-inline:5px}
+ #sentenceTools .od-icon {display:none}
+}
+
+/* 同一组任务条件既出现在开场说明卡，也能在反馈中核对。 */
+.voice-conditions {
+ display:flex; flex-wrap:wrap; gap:6px 20px;
+ margin-top:14px; padding-top:12px; border-top:1px solid #d9e8e3;
+ font-size:15px; font-weight:600; color:var(--deep);
+}
+.voice-context { border-left:3px solid #86cabb; padding-inline-start:14px }
+.voice-context p { font-size:15px }
+.voice-context .small { margin-top:6px }
+.practice-conditions { border-block:1px solid var(--line); font-size:15px }
+.practice-conditions > .stack { margin-bottom:14px; gap:8px }
+.difficulty-sources summary,.practice-conditions summary { color:var(--teal); font-size:15px; overflow-wrap:anywhere }
+.difficulty-sources > .line { padding-block:10px }
+.difficulty-sources .ico { width:36px; height:36px }
+#difficultyFeedback .summary { gap:10px }
+#difficultyFeedback h3 { margin-top:6px }
+#difficultyFeedback [aria-pressed="true"] { box-shadow:inset 0 0 0 1px var(--teal) }
+@media(max-width:767px) {
+ .voice-conditions { font-size:14px; column-gap:14px }
+ #difficultyFeedback .summary { padding:14px }
+}
+
+/* 先读本场结果，再按需要跳到单条判定、重点分析和转写。 */
+.voice-feedback #voiceAdvice{scroll-margin-top:16px}
+#voiceAdvice:focus,#voiceEvidence:focus{outline:none}
+#voiceAdvice:focus-visible h2,#voiceEvidence:focus-visible h2{color:var(--deep)}
+#trainingLink>button{width:100%}
+.voice-feedback .suggestion .top{gap:4px 12px}
+.voice-feedback .savedSuggestion{color:var(--deep)}
+.transferRecap{background:#eff8f5;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;justify-content:space-between;color:var(--deep);border-radius:12px;padding:4px 14px;font-size:15px}
+.transferRecap .link{flex:none}
+.voice-feedback .panel:has(>.voice-meta){--gap:10px}
+@media(max-width:767px){
+ .voice-feedback .panel:has(>.voice-meta){padding-block:16px;--gap:8px}
+ .voice-feedback .panel:has(>.voice-meta)>.tags:last-child{gap:4px 16px}
+ .voice-feedback .review{gap:10px}
+ .transferRecap{font-size:14px;padding:6px 10px}
+ .transferRecap>span{padding-block:6px}
+}

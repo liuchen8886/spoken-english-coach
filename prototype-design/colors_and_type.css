@@ -1,0 +1,93 @@
+/* SpeakFlow • load once before the component sheets. No remote imports. */
+:root {
+  --paper: #f5f7f8;
+  --white: #ffffff;
+  --text: #18282d;
+  --muted: #617077;
+  --line: #e4e9eb;
+  --teal: #007968;
+  --teal-hover: #005f53;
+  --mint: #e3f6f0;
+  --deep: #064940;
+  --hero: #06483f;
+  --call: #073f39;
+  --brand: #008574;
+  --focus: #18af9c;
+  --orange: #a85819;
+  --red: #b83743;
+  --danger-surface: #fff0ef;
+  --blue: #356cbd;
+  --blue-bg: #e9f1ff;
+  --purple: #7356bf;
+  --purple-bg: #f1edff;
+  --amber: #b9631c;
+  --amber-bg: #fff2e2;
+  --subtle: #f3f8f7;
+  --inverse-ink: #07574a;
+  --hero-copy: #d2e8e3;
+  --live: #9bffe6;
+  --chart-history: #75cdbb;
+  --font-body: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-heading: "PingFang SC","Microsoft YaHei","Avenir Next",system-ui,sans-serif;
+  --font-english: "Avenir Next",system-ui,sans-serif;
+  --font-mono: ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --caption: 13px;
+  --small: 14px;
+  --control: 15px;
+  --base: 16px;
+  --item: 17px;
+  --sub: 20px;
+  --heading: clamp(26px,2.2vw,34px);
+  --display: clamp(26px,2.25vw,36px);
+  --numeral: clamp(22px,2vw,30px);
+  --weight-body: 400;
+  --weight-action: 550;
+  --weight-heading: 650;
+  --weight-brand: 750;
+  --leading-body: 1.55;
+  --leading-heading: 1.4;
+  --leading-copy: 1.7;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --gap: var(--space-6);
+  --pad: var(--space-7);
+  --side: clamp(208px,16.8vw,256px);
+  --content-width: 1240px;
+  --guide-width: 1080px;
+  --touch: 44px;
+  --od-icon-size: 21px;
+  --radius-control: 10px;
+  --radius-nav: 12px;
+  --radius-icon: 14px;
+  --radius: 18px;
+  --radius-dialog: 20px;
+  --radius-hero: 22px;
+  --radius-guide: 24px;
+  --radius-pill: 100px;
+  --shadow: 0 2px 5px #18282d03;
+  --shadow-dialog: 0 20px 80px #00221d30;
+  --shadow-guide: 0 16px 48px #113e3310, 0 2px 8px #113e3307;
+  --scrim: #122b3066;
+  --speed: 180ms;
+  --speech-cycle: 800ms;
+  --toast-duration: 2600ms;
+}
+@media(min-width:1440px){:root{--gap:var(--space-7);--pad:var(--space-8)}}
+@media(max-width:1199px){:root{--gap:var(--space-5);--pad:var(--space-5);--side:196px}}
+@media(max-width:1023px){:root{--side:0px}}
+@media(max-width:767px){:root{--gap:var(--space-4);--radius:16px;--radius-hero:18px;--radius-guide:18px;--sub:18px;--heading:24px;--display:clamp(21px,5.8vw,26px)}}
+@media(max-width:374px){:root{--pad:14px;--heading:21px;--display:20px}}
+@media(prefers-reduced-motion:reduce){:root{--speed:0ms}}
+.sf-body {font:var(--weight-body) var(--base)/var(--leading-body) var(--font-body);color:var(--text);background:var(--paper)}
+.sf-title {font:var(--weight-heading) var(--heading)/var(--leading-heading) var(--font-heading);letter-spacing:-.6px}
+.sf-en {font-family:var(--font-english);overflow-wrap:anywhere}
+.sf-stat {font:var(--weight-heading) var(--numeral)/1.2 var(--font-english);font-variant-numeric:tabular-nums}
+.sf-meta {font-size:var(--small);color:var(--muted)}

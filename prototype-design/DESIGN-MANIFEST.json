@@ -1,0 +1,251 @@
+{
+  "schema": "open-design.design-manifest.v1",
+  "title": "4082e9f0-68d2-4650-8a62-2c83efb2676d",
+  "entryFile": "examples/source/index.html",
+  "sourceFiles": {
+    "all": [
+      "app.js",
+      "assets/credits.json",
+      "assets/logo.svg",
+      "assets/waveform.svg",
+      "assets/wordmark.svg",
+      "colors_and_type.css",
+      "context/provenance.md",
+      "context/source-context.md",
+      "DESIGN.md",
+      "examples/source/app.js",
+      "examples/source/index.html",
+      "examples/source/progress.js",
+      "examples/source/spec.md",
+      "examples/source/topics.js",
+      "examples/source/training.css",
+      "examples/source/ui.css",
+      "examples/source/voice.js",
+      "examples/source/welcome.css",
+      "examples/source/welcome.js",
+      "examples/source/words.js",
+      "index.html",
+      "progress.js",
+      "spec.md",
+      "topics.js",
+      "training.css",
+      "ui.css",
+      "voice.js",
+      "welcome.css",
+      "welcome.js",
+      "words.js"
+    ],
+    "html": [
+      "examples/source/index.html",
+      "index.html"
+    ],
+    "css": [
+      "colors_and_type.css",
+      "examples/source/training.css",
+      "examples/source/ui.css",
+      "examples/source/welcome.css",
+      "training.css",
+      "ui.css",
+      "welcome.css"
+    ],
+    "scriptsAndComponents": [
+      "app.js",
+      "examples/source/app.js",
+      "examples/source/progress.js",
+      "examples/source/topics.js",
+      "examples/source/voice.js",
+      "examples/source/welcome.js",
+      "examples/source/words.js",
+      "progress.js",
+      "topics.js",
+      "voice.js",
+      "welcome.js",
+      "words.js"
+    ],
+    "assets": [
+      "assets/credits.json",
+      "assets/logo.svg",
+      "assets/waveform.svg",
+      "assets/wordmark.svg",
+      "context/provenance.md",
+      "context/source-context.md",
+      "DESIGN.md",
+      "examples/source/spec.md",
+      "spec.md"
+    ]
+  },
+  "screens": [
+    {
+      "file": "examples/source/index.html",
+      "role": "launcher-overview",
+      "implementationNote": "Use this as the navigation/overview entry only; implement each linked screen file as its own route/surface."
+    },
+    {
+      "file": "index.html",
+      "role": "launcher-overview",
+      "implementationNote": "Use this as the navigation/overview entry only; implement each linked screen file as its own route/surface."
+    }
+  ],
+  "screenFilePolicy": {
+    "mode": "screen-file-first",
+    "entryFileRole": "launcher-overview",
+    "rules": [
+      "Each distinct user-facing screen or surface must be delivered and implemented as its own file/route.",
+      "If a landing page is present or requested, keep it in landing.html and do not merge it into the product app screen.",
+      "When multiple HTML screens exist, index.html is a launcher/overview only; it must not be treated as the combined final UI.",
+      "Keep product app screens, landing pages, platform screens, and OS widget surfaces separate in production code."
+    ]
+  },
+  "appModules": [
+    "Identify domain-specific in-app modules from the exported UI; do not reduce them to generic cards.",
+    "For each major module, implement purpose, default/loading/empty/error/success states, and responsive behavior.",
+    "Keep app modules separate from OS home-screen widgets in the production component model."
+  ],
+  "osWidgets": [
+    "If the export includes home-screen, lock-screen, Live Activity, tablet glance, or Android widget surfaces, implement them as platform quick-access surfaces outside the app UI.",
+    "If none are present, do not invent OS widgets unless the product requirements request them."
+  ],
+  "landingPage": {
+    "detection": "Inspect files and screen names for a marketing/landing page surface. If present, keep it separate from product app screens.",
+    "requiredSections": [
+      "hero",
+      "value props",
+      "product proof/screenshots",
+      "feature proof",
+      "CTA"
+    ]
+  },
+  "tokens": {
+    "source": [
+      "colors_and_type.css",
+      "examples/source/training.css",
+      "examples/source/ui.css",
+      "examples/source/welcome.css",
+      "training.css",
+      "ui.css",
+      "welcome.css"
+    ],
+    "required": [
+      "background",
+      "surface",
+      "foreground",
+      "muted text",
+      "border",
+      "accent",
+      "radius",
+      "shadow",
+      "spacing",
+      "type scale",
+      "motion"
+    ],
+    "note": "Extract/freeze tokens before framework implementation so coding tools do not substitute default theme colors or typography."
+  },
+  "interactions": {
+    "source": [
+      "app.js",
+      "examples/source/app.js",
+      "examples/source/progress.js",
+      "examples/source/topics.js",
+      "examples/source/voice.js",
+      "examples/source/welcome.js",
+      "examples/source/words.js",
+      "progress.js",
+      "topics.js",
+      "voice.js",
+      "welcome.js",
+      "words.js"
+    ],
+    "requiredStates": [
+      "default",
+      "hover",
+      "focus",
+      "active",
+      "disabled",
+      "loading",
+      "empty",
+      "error",
+      "success"
+    ],
+    "requiredBehaviors": [
+      "forms/validation where present",
+      "tabs/filters where present",
+      "dialogs/sheets/drawers where present",
+      "copy/generate/share actions where present",
+      "player or quick controls where present"
+    ],
+    "note": "If the prototype is static, derive missing behavior from visible controls and document it before coding."
+  },
+  "responsiveViewports": [
+    {
+      "name": "mobile-compact",
+      "width": 360,
+      "height": 800,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-standard",
+      "width": 390,
+      "height": 844,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-large",
+      "width": 430,
+      "height": 932,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "foldable-small-tablet",
+      "width": 600,
+      "height": 960,
+      "category": "foldable-tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-portrait",
+      "width": 820,
+      "height": 1180,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-landscape",
+      "width": 1024,
+      "height": 768,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "laptop",
+      "width": 1366,
+      "height": 768,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "wide",
+      "width": 1920,
+      "height": 1080,
+      "category": "wide",
+      "mustAvoidHorizontalScroll": true
+    }
+  ],
+  "implementationChecklist": [
+    "Open entryFile first and map screens, modules, tokens, and interactions.",
+    "Extract tokens before writing framework components.",
+    "Implement app-specific modules with real states instead of generic card grids.",
+    "Preserve or rebuild JS interactions for meaningful UX actions.",
+    "Validate screenshots at desktop/tablet/mobile viewports with no horizontal overflow.",
+    "Keep landing pages, in-app modules, and OS widgets as separate implementation surfaces."
+  ]
+}

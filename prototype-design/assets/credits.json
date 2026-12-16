@@ -1,0 +1,41 @@
+{
+  "project": "796d1d59-166a-422c-b91e-e8ee5207f6ab",
+  "source": "User-supplied SpeakFlow prototype",
+  "license": "No separate redistribution license supplied",
+  "files": {
+    "logo.svg": "app.js • logo",
+    "waveform.svg": "app.js • art()",
+    "wordmark.svg": "Derived lockup using app.js logo and welcome.css .welcomeBrand",
+    "../build/icons.js": "app.js and welcome.js • inline paths",
+    "../build/icons/": [
+      "today.svg",
+      "topic.svg",
+      "book.svg",
+      "graph.svg",
+      "settings.svg",
+      "calendar.svg",
+      "bell.svg",
+      "right.svg",
+      "back.svg",
+      "arrow.svg",
+      "close.svg",
+      "plus.svg",
+      "check.svg",
+      "clock.svg",
+      "mic.svg",
+      "chat.svg",
+      "wave.svg",
+      "layers.svg",
+      "repeat.svg",
+      "bolt.svg",
+      "play.svg",
+      "pause.svg",
+      "edit.svg",
+      "end.svg",
+      "mute.svg",
+      "briefcase.svg",
+      "team.svg",
+      "plane.svg"
+    ]
+  }
+}
