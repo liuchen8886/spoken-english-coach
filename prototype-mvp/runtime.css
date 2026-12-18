@@ -1,0 +1,26 @@
+.run-message {
+ width:min(600px,100%);
+ margin:clamp(32px,8vh,90px) auto 0;
+ padding:clamp(22px,4vw,44px);
+ gap:20px
+}
+.run-message h1 {font-size:var(--heading)}
+.run-message h1+p {margin-top:8px}
+.run-message .summary h3 {margin:6px 0}
+.run-message .line {border-block:1px solid var(--line)}
+.run-message .ico {width:54px;height:54px;--od-icon-size:26px}
+.run-message .tags {gap:12px}
+.run-login {margin:clamp(8vh,12vh,110px) auto 0;width:min(456px,100%);gap:28px}
+.run-brand {font-size:24px;letter-spacing:-.75px;font-weight:700;justify-content:center}
+.run-login .run-message {margin:0;justify-items:center;text-align:center}
+.run-login .run-message>.stack {width:100%;gap:6px}
+body:has(.run-login) aside, .head:has(+.run-login) {display:none}
+body:has(.run-login) main {margin:0}
+@media(max-width:450px) {
+ .run-message {margin-top:12px}
+ .run-message .tags {gap:8px}
+ .run-message .tags .primary {flex-grow:1}
+}
+@media(max-width:359px) {
+ .run-message {padding:18px}
+}

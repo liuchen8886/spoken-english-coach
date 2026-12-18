@@ -9,6 +9,11 @@ Thumbs.db
 *.swp
 *.swo
 
+# Temporary files and local backups
+*~
+*.tmp
+*.bak
+
 # Local environment overrides
 .env
 .env.local

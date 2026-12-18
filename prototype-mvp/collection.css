@@ -1,0 +1,89 @@
+/* 收藏确认与原句来源。 */
+dialog:has(.collectionFoot) {
+  width:min(600px,calc(100% - 28px));
+  scroll-padding-block:80px 100px;
+}
+.collectionForm label,.collectionSource,.wordExample {
+  overflow-wrap:anywhere;
+  min-width:0;
+}
+.collectionForm label {grid-template-columns:minmax(0,1fr)}
+.collectionForm textarea {min-height:74px}
+.collectionSource {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:6px;
+  padding:0 0 0 14px;
+  border-left:3px solid #b3e1d5;
+}
+.collectionForm .collectionSource {
+  background:#f1f8f6;
+  padding:12px 16px;
+  border:0;
+  border-radius:12px;
+}
+.collectionSource .link {justify-self:start}
+.collectionSource mark {background:#bceade;color:var(--deep);border-radius:3px;padding:1px 0}
+.collectionSource details {font-size:15px}
+.collectionSource summary {font-size:14px;min-height:var(--control);padding:7px 0;font-weight:550;color:#415c5a}
+.collectionSource details p {margin-top:6px}
+.collectionSource .english {font-size:16px;line-height:1.58}
+.collectionSource #quotePicker>.link {min-height:var(--control)}
+.collectionSource #quotePicker:has(.quoteTokens) {padding-top:12px}
+.quoteTokens {display:flex;gap:5px;flex-wrap:wrap;margin:10px 0}
+.quoteTokens button {
+  background:white;
+  border:1px solid var(--line);
+  padding:3px 7px;
+  font-weight:450;
+  min-height:var(--control);
+  border-radius:8px;
+  font-size:15px;
+  max-width:100%;
+}
+.collectionSource .quoteTokens button[aria-pressed=true] {background:var(--teal);color:white;border-color:var(--teal)}
+@media(max-width:460px){
+ .collectionFoot .btn,.collectionFoot .primary {padding-inline:10px;font-size:14px}
+ .collectionForm .collectionSource {padding:10px 12px}
+}
+
+/* 窄屏时搜索与筛选上下排列。 */
+.bookFilters{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding-bottom:var(--inset)}
+.bookSearch{display:flex;align-items:center;gap:8px;border:1px solid #bdcdcf;border-radius:var(--control-radius);padding-left:14px;color:var(--muted);min-width:0}
+.bookSearch:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+.bookSearch input[type=search]{border:none;box-shadow:none;outline:none;padding:12px 10px 12px 0;min-width:0;font-weight:400;font-size:16px;color:var(--text)}
+.bookSearch input::placeholder{color:#65757b;opacity:1}
+.bookFilters .segment{display:grid;grid-template-columns:minmax(44px,.82fr) repeat(4,1fr)}
+.bookPanel .wordList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+.bookPanel .wordList .line{border-top:1px solid var(--line);align-items:center;min-width:0;padding:20px 0}
+.bookPanel .line .od-field{gap:6px;min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.bookPanel .line .tags{gap:5px 6px;margin-top:3px}
+.bookPanel .line .wordDue{margin-left:4px;font-size:13px}
+.bookPanel .empty{grid-column:1/-1;border-top:1px solid var(--line)}
+.bookPanel{padding-bottom:8px}
+.wordOverview{display:grid;align-items:center;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:var(--gap)}
+.wordOverview .reviewDates{max-width:none}
+.wordOverview .wordMeaning{--gap:10px}
+.wordMeaning .muted{font-size:15px;margin-top:2px}
+.wordActions{grid-column:1/-1;border-top:1px solid var(--line);padding-top:var(--inset)}
+@media(max-width:940px){
+ .bookPanel .wordList{grid-template-columns:minmax(0,1fr)}
+ .bookFilters,.wordOverview{grid-template-columns:minmax(0,1fr)}
+ .bookFilters{gap:12px}
+ .bookFilters .segment .tab{padding-inline:2px}
+}
+@media(min-width:941px) and (max-width:1250px),(max-width:520px){
+ .bookPanel .wordList .line{padding:16px 0}
+ .bookPanel .wordList{column-gap:24px}
+ .bookFilters .segment .tab{padding-inline:10px}
+}
+@media(max-width:520px){
+ .bookFilters .segment .tab{font-size:clamp(13px,3.6vw,14px);padding-inline:1px}
+ .bookPanel{padding:var(--inset) var(--inset) 2px}
+ .bookSearch input[type=search]{padding-block:10px;min-height:var(--control)}
+}
+@media(max-width:374px){
+ .wordActions button{padding-inline:10px;font-size:14px}
+ .wordActions{gap:6px}
+ .bookPanel .chip{padding-inline:8px}
+}

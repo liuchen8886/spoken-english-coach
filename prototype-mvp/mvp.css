@@ -1,0 +1,26 @@
+/* 沿用冻结稿的网格、圆角和颜色，收紧仅含一项的模块。 */
+.exampleBar{flex-wrap:wrap;gap:4px 16px}
+.exampleBar .tags{margin-left:auto;gap:16px}
+.exampleBar .link{font-size:var(--small)}
+.demoBelow{padding:0 4px;color:var(--muted);background:transparent;font-size:13px}
+.sampleDivider{padding:20px 0 8px;border-top:1px solid var(--line)}
+.demoList{margin-top:12px}
+.topicAside{padding-block:6px}
+.topicEditor textarea{min-height:82px}
+.topicEditor .topicBudgets{gap:6px;border-radius:12px;padding:4px;background:var(--paper)}
+.topicBudgets .tab.on{background:white;box-shadow:0 1px 4px #1638311a;color:var(--teal)}
+.topicEditor .topicBudgets button{white-space:nowrap}
+.topicReview .od-field{gap:6px}
+.topicEditor select,.topicEditor input{width:100%}
+.topicCard .topicActions{margin-top:auto}
+.topicCard .topicActions .link{margin-left:auto}
+.task .od-field{min-width:0}
+.task .od-field b{overflow-wrap:anywhere}
+.daySummary .od-fill{min-width:0}
+.planReason{margin:14px 0 8px}
+.tasks .resumeNote{margin-bottom:12px}
+dialog .dialogBody{scroll-padding:20px}
+@media(max-width:420px){.topicEditor .topicBudgets{gap:2px}.topicEditor .topicBudgets button{font-size:13px}
+.exampleBar .tags{gap:12px}.exampleBar:not(.demoBelow){row-gap:0}.exampleBar:not(.demoBelow):has(.tags button:nth-child(3)){padding-top:10px}
+.topicCard .topicActions .link{margin-left:0}
+}
