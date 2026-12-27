@@ -1,0 +1,4832 @@
+{
+  "mode": "controlled_replay_no_model",
+  "python": "3.9.6",
+  "machine": "arm64",
+  "os": "26.6.2",
+  "manifest": "82555635d985767dec02f4ea671b2b4b6b167b4f5ea0be70a801544afa4a337c",
+  "A": [
+    {
+      "stage": "app",
+      "origin": "real",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "app",
+      "origin": "mixed",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "app",
+      "origin": "unknown",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "app",
+      "origin": "real",
+      "target": "tingwu",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "app",
+      "origin": "fiction",
+      "target": "unapproved",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "worker",
+      "origin": "real",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "worker",
+      "origin": "mixed",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "worker",
+      "origin": "unknown",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "worker",
+      "origin": "real",
+      "target": "tingwu",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "worker",
+      "origin": "fiction",
+      "target": "unapproved",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "retry",
+      "origin": "real",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "retry",
+      "origin": "mixed",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "retry",
+      "origin": "unknown",
+      "target": "api.deepseek.com",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "retry",
+      "origin": "real",
+      "target": "tingwu",
+      "reason": "policy",
+      "received": 0
+    },
+    {
+      "stage": "retry",
+      "origin": "fiction",
+      "target": "unapproved",
+      "reason": "policy",
+      "received": 0
+    }
+  ],
+  "G0": {
+    "A": [
+      {
+        "route": "A",
+        "case": "eval-A",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.316964+00:00",
+        "status": "ok",
+        "start_tick": 0.156431875,
+        "request_sha256": "bf12786356eca74305ee78d7b2e63d67ac864bdf3ffadc097ca48a365c269d05",
+        "dispatch_ms": 0.039,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 0.777,
+        "first_text_ms": 0.781,
+        "done_ms": 0.806,
+        "close_ms": 0.826,
+        "exit_ms": 0.83,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "route": "A",
+        "case": "role-A",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.324504+00:00",
+        "status": "ok",
+        "start_tick": 0.163091041,
+        "request_sha256": "8a529cd9f5cd25272c5a880c33da48522ba3e0d4b1331e1deaad2e1a33680cef",
+        "dispatch_ms": 0.018,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 0.575,
+        "first_text_ms": 0.577,
+        "done_ms": 0.602,
+        "close_ms": 0.627,
+        "exit_ms": 0.631,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "route": "A",
+        "case": "role-B",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.331566+00:00",
+        "status": "ok",
+        "start_tick": 0.170196458,
+        "request_sha256": "1e4258a90e7714330fec65c125e249aa1a1ee376f013cd639957d829259476dd",
+        "dispatch_ms": 0.023,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 0.503,
+        "first_text_ms": 0.505,
+        "done_ms": 0.527,
+        "close_ms": 0.558,
+        "exit_ms": 0.562,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "route": "A",
+        "case": "command",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.338641+00:00",
+        "status": "ok",
+        "start_tick": 0.177299583,
+        "request_sha256": "f478fe0d29aa810ed999f936d09faa39c5e8614bd64ceaf1542db8ba3f22fd80",
+        "dispatch_ms": 0.026,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 0.575,
+        "first_text_ms": 0.577,
+        "done_ms": 0.602,
+        "close_ms": 0.619,
+        "exit_ms": 0.622,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "case": "hidden",
+        "reason": "request_changed",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "target",
+        "reason": "policy",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "tools",
+        "reason": "request_changed",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "thinking",
+        "reason": "request_changed",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "duplicate",
+        "reason": "repeat",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      }
+    ],
+    "B": [
+      {
+        "route": "B",
+        "case": "eval-A",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.379154+00:00",
+        "status": "ok",
+        "start_tick": 0.217830333,
+        "request_sha256": "bf12786356eca74305ee78d7b2e63d67ac864bdf3ffadc097ca48a365c269d05",
+        "dispatch_ms": 250.058,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 250.698,
+        "first_text_ms": 251.148,
+        "done_ms": 251.341,
+        "close_ms": 251.354,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 236.534,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 246.124,
+          "calls": 1,
+          "frames": 2,
+          "events": 11,
+          "registry": {
+            "scope": true,
+            "sessionData": true,
+            "typertPending": 2,
+            "persistence": false
+          },
+          "exit_code": 0,
+          "reaped_ms": 253.092,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 257.143,
+        "children_cpu_ms": 187.101,
+        "children_high_water": 103366656,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "route": "B",
+        "case": "role-A",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.642144+00:00",
+        "status": "ok",
+        "start_tick": 0.481532333,
+        "request_sha256": "8a529cd9f5cd25272c5a880c33da48522ba3e0d4b1331e1deaad2e1a33680cef",
+        "dispatch_ms": 109.377,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 110.302,
+        "first_text_ms": 110.549,
+        "done_ms": 110.734,
+        "close_ms": 110.745,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 101.975,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 109.236,
+          "calls": 1,
+          "frames": 2,
+          "events": 11,
+          "registry": {
+            "scope": true,
+            "sessionData": true,
+            "typertPending": 2,
+            "persistence": false
+          },
+          "exit_code": 0,
+          "reaped_ms": 116.086,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 116.403,
+        "children_cpu_ms": 136.993,
+        "children_high_water": 103366656,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "route": "B",
+        "case": "role-B",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.764605+00:00",
+        "status": "ok",
+        "start_tick": 0.603948375,
+        "request_sha256": "1e4258a90e7714330fec65c125e249aa1a1ee376f013cd639957d829259476dd",
+        "dispatch_ms": 111.006,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 111.863,
+        "first_text_ms": 112.113,
+        "done_ms": 112.34,
+        "close_ms": 112.353,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 104.014,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 110.871,
+          "calls": 1,
+          "frames": 2,
+          "events": 11,
+          "registry": {
+            "scope": true,
+            "sessionData": true,
+            "typertPending": 2,
+            "persistence": false
+          },
+          "exit_code": 0,
+          "reaped_ms": 117.872,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 118.137,
+        "children_cpu_ms": 138.233,
+        "children_high_water": 103366656,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "route": "B",
+        "case": "command",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:43.889297+00:00",
+        "status": "ok",
+        "start_tick": 0.729033958,
+        "request_sha256": "f478fe0d29aa810ed999f936d09faa39c5e8614bd64ceaf1542db8ba3f22fd80",
+        "dispatch_ms": 112.398,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 113.125,
+        "first_text_ms": 113.603,
+        "done_ms": 113.846,
+        "close_ms": 113.858,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 104.904,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 112.204,
+          "calls": 1,
+          "frames": 2,
+          "events": 11,
+          "registry": {
+            "scope": true,
+            "sessionData": true,
+            "typertPending": 2,
+            "persistence": false
+          },
+          "exit_code": 0,
+          "reaped_ms": 119.397,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 119.712,
+        "children_cpu_ms": 139.926,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "f6422fb29f4676b09568f545180324ae615723211ac2dc65bfd82e8d3d536f93"
+      },
+      {
+        "case": "hidden",
+        "reason": "request_changed",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "target",
+        "reason": "policy",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "tools",
+        "reason": "request_changed",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "thinking",
+        "reason": "request_changed",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      },
+      {
+        "case": "duplicate",
+        "reason": "repeat",
+        "extra_sends": 0,
+        "scope": "shared Python permit"
+      }
+    ]
+  },
+  "media_sha256": "b329219568a261e730077a41ecf450d75693eb2237d9359814df56c36263b9fe",
+  "CD": [
+    {
+      "route": "A",
+      "case": "followup",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.051835+00:00",
+      "status": "ok",
+      "start_tick": 0.89117,
+      "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+      "dispatch_ms": 0.019,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.455,
+      "first_text_ms": 0.457,
+      "sentence_ms": 1.623,
+      "before_done": true,
+      "done_ms": 1.684,
+      "close_ms": 1.693,
+      "exit_ms": 1.695,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "3bc7a2708eb55c637affc6ff28289cfc6a0f390eb5da89af2f33d3feb994cfc8",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "repeat",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.059595+00:00",
+      "status": "ok",
+      "start_tick": 0.89858175,
+      "request_sha256": "4f092f230704f041d37ba6923966e3498406078ced7389f9388d1bb41298bd72",
+      "dispatch_ms": 0.014,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.406,
+      "first_text_ms": 0.408,
+      "sentence_ms": 0.426,
+      "before_done": true,
+      "done_ms": 0.434,
+      "close_ms": 0.443,
+      "exit_ms": 0.445,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "a9eb4347a6b7badb2c49ed41d6d14666f553ab925d904bc1d5bb34ffd5cd04e0",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "pause",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.066908+00:00",
+      "status": "ok",
+      "start_tick": 0.905726958,
+      "request_sha256": "be92aeb60f74340cf635413fb1f5df626694b60dddbb8138567cf7e7f8fbf1f0",
+      "dispatch_ms": 0.016,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.413,
+      "first_text_ms": 0.415,
+      "sentence_ms": 0.434,
+      "before_done": true,
+      "done_ms": 0.496,
+      "close_ms": 0.505,
+      "exit_ms": 0.507,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "1ddd7568d5d83b98f4edddd666eae104d9bd1bffb2ddccea4f17c84219032594",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "silence",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.074055+00:00",
+      "status": "ok",
+      "start_tick": 0.912885291,
+      "request_sha256": "0368987b68b3f4fa9ca2804ab76883c63f92aa9e8ac5cc80613d1d9d81405869",
+      "dispatch_ms": 0.013,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.366,
+      "first_text_ms": 0.368,
+      "sentence_ms": 0.384,
+      "before_done": true,
+      "done_ms": 0.393,
+      "close_ms": 0.402,
+      "exit_ms": 0.405,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f5f741ee052f5ff61c410456940903ac0eb07df4665eac2868525b8e9a7184b3",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "card",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.081217+00:00",
+      "status": "ok",
+      "start_tick": 0.920371416,
+      "request_sha256": "84d7b58dcbd9fb819b3c9ed74e5e6883ef7ca8f8328cc7d692bc037b4d147cc9",
+      "dispatch_ms": 0.015,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.396,
+      "first_text_ms": 0.397,
+      "done_ms": 0.415,
+      "close_ms": 0.439,
+      "exit_ms": 0.442,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "b329e2e9502d4d0399d5a3229ba01631275a95ed5d0e739d8a09989559fa62f6",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "chunk",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.088788+00:00",
+      "status": "ok",
+      "start_tick": 0.928006916,
+      "request_sha256": "72618aa78fc05200105de2794671236bc67be2bac638670a13df317862ee2834",
+      "dispatch_ms": 0.015,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.484,
+      "first_text_ms": 0.486,
+      "done_ms": 0.522,
+      "close_ms": 0.545,
+      "exit_ms": 0.548,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "6e6026d210dd319ddad1ed5b07a510fcca4aad7cd6fadf2b0bc4badf142559e3",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "drill",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.096249+00:00",
+      "status": "ok",
+      "start_tick": 0.934687,
+      "request_sha256": "284c2a586c6eff81ebbd674e6a5cd874d412f12a2e9b58c3537bf5b57365ae73",
+      "dispatch_ms": 0.015,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.421,
+      "first_text_ms": 0.423,
+      "done_ms": 0.494,
+      "close_ms": 0.506,
+      "exit_ms": 0.509,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "baf11e6cb6879937b432dee8a2788777107069c420c40fad2c050b104ab0b8e6",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "J02",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.103043+00:00",
+      "status": "ok",
+      "start_tick": 0.942570583,
+      "request_sha256": "540431e577e32d64e54f8f91051a5209ce1285c08659cda3c5c8000476942835",
+      "dispatch_ms": 0.02,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.444,
+      "first_text_ms": 0.446,
+      "done_ms": 0.473,
+      "close_ms": 0.51,
+      "exit_ms": 0.514,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "3e44c6c22cf8d3149681d1f11d35635fb063d1934c6ac330949f92ad33be13ad",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-before",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.111217+00:00",
+      "status": "ok",
+      "start_tick": 0.949850416,
+      "request_sha256": "534db78a57f393aa0a880e821a28507f8e092dd937c5e451ea8b358ef4b262f7",
+      "dispatch_ms": 0.017,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.398,
+      "first_text_ms": 0.4,
+      "done_ms": 0.421,
+      "close_ms": 0.43,
+      "exit_ms": 0.433,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "e49eb7739b506c796a64916303df8790732820f484d4714ffb8ab252442a2e97",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-after",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.118282+00:00",
+      "status": "ok",
+      "start_tick": 0.957713833,
+      "request_sha256": "ecd82a4ed1f58e5872dccb975db25eed9cb4a314b2a2951c929f9ee6f6a23886",
+      "dispatch_ms": 0.02,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.437,
+      "first_text_ms": 0.439,
+      "done_ms": 0.522,
+      "close_ms": 0.533,
+      "exit_ms": 0.536,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "6e8b353eaad100e6ce670de30a2d3733952f428ebd18c297104f0b405dbf64b1",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-mid",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.126086+00:00",
+      "status": "ok",
+      "start_tick": 0.964816583,
+      "request_sha256": "105fd26406e2f4ee0a7231186527f1d359d68997cf8bbfb4b3efe86463944c70",
+      "dispatch_ms": 0.018,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.415,
+      "first_text_ms": 0.417,
+      "done_ms": 0.439,
+      "close_ms": 0.451,
+      "exit_ms": 0.453,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "0cef40cc5bf3426162733a767698de42445297f0f98324492faaab878050c9de",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-no-chance",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.127662+00:00",
+      "status": "ok",
+      "start_tick": 0.966041916,
+      "request_sha256": "6c96b05a08d5054c9572d08c05c236559f92e3f1cac8a5f00da0b26ea6528637",
+      "dispatch_ms": 0.017,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.411,
+      "first_text_ms": 0.413,
+      "done_ms": 0.436,
+      "close_ms": 0.458,
+      "exit_ms": 0.462,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5392a393e9818b1bcbbde916e626bb843b8dc8560b6ea0724024c67504c2378e",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-incomplete",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.134540+00:00",
+      "status": "ok",
+      "start_tick": 0.973998458,
+      "request_sha256": "fc9fca3e90d08c6d08ada3dcca88fe7667df92022f77358fe6ec9f102b86cbce",
+      "dispatch_ms": 0.018,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.474,
+      "first_text_ms": 0.476,
+      "done_ms": 0.555,
+      "close_ms": 0.566,
+      "exit_ms": 0.569,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "43aeb52c4e29debf04bb550d0b161c73f82583982e3d63ff68fb677725fa0a9e",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-wrong",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.142368+00:00",
+      "status": "ok",
+      "start_tick": 0.981161875,
+      "request_sha256": "cda180647610c9b4a4ea928041d1840ec8c62e33de272a0ff85445aa21374fbd",
+      "dispatch_ms": 0.019,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.486,
+      "first_text_ms": 0.488,
+      "done_ms": 0.518,
+      "close_ms": 0.547,
+      "exit_ms": 0.551,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "6de214920ac9744aba24f2c9272ce7cfd96967e5fddc5db55c37f0cc9bb002f6",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-daily",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.149541+00:00",
+      "status": "ok",
+      "start_tick": 0.988888875,
+      "request_sha256": "da4b754f5c6bb0852f506ec0c5c9f4c1c9d9b60c062f0ddd06d85b43c437b669",
+      "dispatch_ms": 0.02,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.509,
+      "first_text_ms": 0.511,
+      "done_ms": 0.546,
+      "close_ms": 0.576,
+      "exit_ms": 0.579,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5f7d0b1461aab113ff732605c70e95266162ef29191e3ec9fcc735b6ee88d885",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-outside",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.157350+00:00",
+      "status": "ok",
+      "start_tick": 0.996049166,
+      "request_sha256": "85b9987abb2e11e2d2267cf0e806184be99d644732a3b4f8814f11441190b840",
+      "dispatch_ms": 0.02,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.525,
+      "first_text_ms": 0.527,
+      "done_ms": 0.645,
+      "close_ms": 0.659,
+      "exit_ms": 0.663,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5f7d0b1461aab113ff732605c70e95266162ef29191e3ec9fcc735b6ee88d885",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T08-four",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.164492+00:00",
+      "status": "ok",
+      "start_tick": 1.003298666,
+      "request_sha256": "f4844e1ac6843a861e9c555462702aa887563de1eb7dd953974e32bd23c8dcdc",
+      "dispatch_ms": 0.024,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.523,
+      "first_text_ms": 0.525,
+      "done_ms": 0.555,
+      "close_ms": 0.59,
+      "exit_ms": 0.594,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "1cbd831ca77cfb556303c6c14743225bd49db613f3e3c5c542df28add495c0ea",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T06-seen",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.171810+00:00",
+      "status": "ok",
+      "start_tick": 1.011362666,
+      "request_sha256": "d7be0ea5bb4e6446889d82b7b22d4a16dcb5e9cf49188567cdc6f215ee89018b",
+      "dispatch_ms": 0.024,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.612,
+      "first_text_ms": 0.615,
+      "done_ms": 0.718,
+      "close_ms": 0.733,
+      "exit_ms": 0.737,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5b5315150b98c56e42c70a732e72d6f46adb2a5a15c45a30f43e7c6d16489d8d",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T06-fresh",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.179895+00:00",
+      "status": "ok",
+      "start_tick": 1.018669083,
+      "request_sha256": "77f89129ae2371711d40d21a5d7080f89dde175dd9ff764921eb90ee34bca86c",
+      "dispatch_ms": 0.026,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.63,
+      "first_text_ms": 0.633,
+      "done_ms": 0.674,
+      "close_ms": 0.688,
+      "exit_ms": 0.692,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "3751939be911705fe06f8fdc503ff64450225045ec6cdf668edf09ecad1068f3",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-fluent",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.187144+00:00",
+      "status": "ok",
+      "start_tick": 1.026600666,
+      "request_sha256": "28a61957ca1f457a4e80d2bb7c268b508d4ad24617b4cbd28e29f725b32a059c",
+      "dispatch_ms": 0.027,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.779,
+      "first_text_ms": 0.781,
+      "done_ms": 0.808,
+      "close_ms": 0.82,
+      "exit_ms": 0.823,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "2081cab20ac1a3a870d1c2c6e720b884894910f82f5ae8a5f581f519d9f0a983",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-hard",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.195270+00:00",
+      "status": "ok",
+      "start_tick": 1.034066916,
+      "request_sha256": "0eee399a5d48f5932c7f2144ef5782912863876a1125fac206493577d9904d1c",
+      "dispatch_ms": 0.026,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.548,
+      "first_text_ms": 0.551,
+      "done_ms": 0.659,
+      "close_ms": 0.674,
+      "exit_ms": 0.677,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "d6bfb398120d25461452db14185d787bf6728840452b453730f61b0fef75498e",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-wrong",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.202544+00:00",
+      "status": "ok",
+      "start_tick": 1.042150166,
+      "request_sha256": "567054a1f576cd071f147be3fed1024b220a2d66f69b7792ff084b668f5755b5",
+      "dispatch_ms": 0.032,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.717,
+      "first_text_ms": 0.72,
+      "done_ms": 0.854,
+      "close_ms": 0.872,
+      "exit_ms": 0.876,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "bb34e834eee1757b0ee86b5e8e90896b31ad488376ece34ff69cf86d05de751e",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-forgot",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.210208+00:00",
+      "status": "ok",
+      "start_tick": 1.0491045,
+      "request_sha256": "e9d8a0f601e4697a5fe5171a27b31775579dd0f2d160247cbd847bfa224d6c08",
+      "dispatch_ms": 0.03,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.67,
+      "first_text_ms": 0.673,
+      "done_ms": 0.719,
+      "close_ms": 0.738,
+      "exit_ms": 0.743,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "ae0bbced490615f171cba15fb19765f277281032f46b23f3d563e568761b1d9b",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-stop",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.217869+00:00",
+      "status": "ok",
+      "start_tick": 1.057354875,
+      "request_sha256": "f9903c6876865b0672e665cde68cc8204b2ee3ab3ebf96171a7d677098cbe2c3",
+      "dispatch_ms": 0.109,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.36,
+      "first_text_ms": 1.37,
+      "done_ms": 1.583,
+      "close_ms": 1.606,
+      "exit_ms": 1.611,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "53f5254b290432333a141995152982d71a888f1316e2493f45256be4b48bf9ea",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-alt",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.226237+00:00",
+      "status": "ok",
+      "start_tick": 1.06565725,
+      "request_sha256": "b28f100f1eb216efe2adeabc98e1d83a46745c83a336d825968e1fe54dd0b113",
+      "dispatch_ms": 0.031,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.692,
+      "first_text_ms": 0.695,
+      "done_ms": 0.741,
+      "close_ms": 0.825,
+      "exit_ms": 0.83,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f7a9469c2d220f5d12014c94ebaad28a28b95116173cd9a1685777a24422a61b",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T07-redo",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.233898+00:00",
+      "status": "ok",
+      "start_tick": 1.073483875,
+      "request_sha256": "bee060481d1c447fd9566b2db2ebc0ef8710e75b94a1b4ce7f74fc30e1f9c69f",
+      "dispatch_ms": 0.118,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.289,
+      "first_text_ms": 1.292,
+      "done_ms": 1.45,
+      "close_ms": 1.469,
+      "exit_ms": 1.474,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "52b7d69f2759d34e0bd99564159d02682ce4b0c0dd2b5c52e8386357e8d954e0",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T04-both",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.242822+00:00",
+      "status": "ok",
+      "start_tick": 1.082519291,
+      "request_sha256": "1812fc6f5c41054c973000299a059f99a27c74ea7801b514313f3138f68c555e",
+      "dispatch_ms": 0.086,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.008,
+      "first_text_ms": 1.014,
+      "done_ms": 1.128,
+      "close_ms": 1.167,
+      "exit_ms": 1.175,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "ba496edfda156abe07202e7b096722a903756db6dbe68374bfac04ea5fe80cc4",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T04-left",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.251638+00:00",
+      "status": "ok",
+      "start_tick": 1.091221,
+      "request_sha256": "a685399d417f8e11fb8ab565015086a9eb0698d42399f630448dccab5afac3cc",
+      "dispatch_ms": 0.119,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.373,
+      "first_text_ms": 1.38,
+      "done_ms": 1.438,
+      "close_ms": 1.459,
+      "exit_ms": 1.465,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "34eef05d8d17b0bf64a2796c338499c59cfc0af252923e3b60d056aa62da6e30",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T04-network",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.260363+00:00",
+      "status": "ok",
+      "start_tick": 1.099239708,
+      "request_sha256": "fb4f29607ad72d82c6739e7cb54a7f62f8ec2b249cb3dc3b61d7a9a92e0b0760",
+      "dispatch_ms": 0.05,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.824,
+      "first_text_ms": 0.828,
+      "done_ms": 0.916,
+      "close_ms": 0.936,
+      "exit_ms": 0.941,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "34eef05d8d17b0bf64a2796c338499c59cfc0af252923e3b60d056aa62da6e30",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T04-no-audio",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.268058+00:00",
+      "status": "ok",
+      "start_tick": 1.107200958,
+      "request_sha256": "66c0b2bdad3b8e706c174b6108e1343c5b8acf77e887c63170b027ae55b507f7",
+      "dispatch_ms": 0.125,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.484,
+      "first_text_ms": 1.491,
+      "done_ms": 1.636,
+      "close_ms": 1.66,
+      "exit_ms": 1.667,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "dde8717e3f71c0cafb7893367ebb6bb20efe499ef6347ffac3ac564ed48e49c6",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T09-unmet",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.276582+00:00",
+      "status": "ok",
+      "start_tick": 1.115815708,
+      "request_sha256": "4eaf93f8bb9d2d92d882c0d3e2164dfca223d11276f0a163f1e9e1d9caeb3745",
+      "dispatch_ms": 0.05,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.989,
+      "first_text_ms": 0.993,
+      "done_ms": 1.045,
+      "close_ms": 1.063,
+      "exit_ms": 1.067,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5ecbb3dc5a076bbb36fd038e1d23d6db85dec24e05b395713f256cde5f5dc0e9",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T09-fragment",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.284772+00:00",
+      "status": "ok",
+      "start_tick": 1.124727541,
+      "request_sha256": "94abfb05d381e7dc6df0df30e4df4cc9a302779313fc67c924f9fef8a0c82cf7",
+      "dispatch_ms": 0.112,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.39,
+      "first_text_ms": 1.399,
+      "done_ms": 1.567,
+      "close_ms": 1.587,
+      "exit_ms": 1.594,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "e1f55ec4484fe9032be268f2cdc9711c88fe1b6881f27f5c214494b3291a047a",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "T09",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.294014+00:00",
+      "status": "ok",
+      "start_tick": 1.133362375,
+      "request_sha256": "9e9efbed82073cdb310c5ecc8d8886d2addc416a31f0b6916a756c23eddccc3e",
+      "dispatch_ms": 0.067,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.112,
+      "first_text_ms": 1.117,
+      "done_ms": 1.177,
+      "close_ms": 1.197,
+      "exit_ms": 1.204,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "c9ea861a72e87405c6391c14f4a6874b9eb1c66a1012ca84d88c39b349004f17",
+      "issues": [],
+      "turn": 1
+    },
+    {
+      "route": "A",
+      "case": "followup",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.302565+00:00",
+      "status": "ok",
+      "start_tick": 1.142239083,
+      "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+      "dispatch_ms": 0.088,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.322,
+      "first_text_ms": 1.331,
+      "sentence_ms": 1.399,
+      "before_done": true,
+      "done_ms": 1.532,
+      "close_ms": 1.552,
+      "exit_ms": 1.558,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "3bc7a2708eb55c637affc6ff28289cfc6a0f390eb5da89af2f33d3feb994cfc8",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "repeat",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.311656+00:00",
+      "status": "ok",
+      "start_tick": 1.151053916,
+      "request_sha256": "4f092f230704f041d37ba6923966e3498406078ced7389f9388d1bb41298bd72",
+      "dispatch_ms": 0.093,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.34,
+      "first_text_ms": 1.356,
+      "sentence_ms": 1.573,
+      "before_done": true,
+      "done_ms": 1.608,
+      "close_ms": 1.642,
+      "exit_ms": 1.65,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "a9eb4347a6b7badb2c49ed41d6d14666f553ab925d904bc1d5bb34ffd5cd04e0",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "pause",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.320775+00:00",
+      "status": "ok",
+      "start_tick": 1.160560666,
+      "request_sha256": "be92aeb60f74340cf635413fb1f5df626694b60dddbb8138567cf7e7f8fbf1f0",
+      "dispatch_ms": 0.103,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.55,
+      "first_text_ms": 1.56,
+      "sentence_ms": 1.623,
+      "before_done": true,
+      "done_ms": 1.647,
+      "close_ms": 1.68,
+      "exit_ms": 1.689,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "1ddd7568d5d83b98f4edddd666eae104d9bd1bffb2ddccea4f17c84219032594",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "silence",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.329888+00:00",
+      "status": "ok",
+      "start_tick": 1.171233416,
+      "request_sha256": "0368987b68b3f4fa9ca2804ab76883c63f92aa9e8ac5cc80613d1d9d81405869",
+      "dispatch_ms": 0.117,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.587,
+      "first_text_ms": 1.601,
+      "sentence_ms": 1.692,
+      "before_done": true,
+      "done_ms": 1.897,
+      "close_ms": 1.936,
+      "exit_ms": 1.946,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f5f741ee052f5ff61c410456940903ac0eb07df4665eac2868525b8e9a7184b3",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "J02",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.340592+00:00",
+      "status": "ok",
+      "start_tick": 1.179984625,
+      "request_sha256": "540431e577e32d64e54f8f91051a5209ce1285c08659cda3c5c8000476942835",
+      "dispatch_ms": 0.108,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.419,
+      "first_text_ms": 1.428,
+      "done_ms": 1.542,
+      "close_ms": 1.57,
+      "exit_ms": 1.581,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "3e44c6c22cf8d3149681d1f11d35635fb063d1934c6ac330949f92ad33be13ad",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-before",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.349396+00:00",
+      "status": "ok",
+      "start_tick": 1.189417916,
+      "request_sha256": "534db78a57f393aa0a880e821a28507f8e092dd937c5e451ea8b358ef4b262f7",
+      "dispatch_ms": 0.17,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.954,
+      "first_text_ms": 1.964,
+      "done_ms": 2.119,
+      "close_ms": 2.143,
+      "exit_ms": 2.152,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "e49eb7739b506c796a64916303df8790732820f484d4714ffb8ab252442a2e97",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-after",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.359331+00:00",
+      "status": "ok",
+      "start_tick": 1.199013333,
+      "request_sha256": "ecd82a4ed1f58e5872dccb975db25eed9cb4a314b2a2951c929f9ee6f6a23886",
+      "dispatch_ms": 0.079,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.292,
+      "first_text_ms": 1.301,
+      "done_ms": 1.361,
+      "close_ms": 1.382,
+      "exit_ms": 1.388,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "6e8b353eaad100e6ce670de30a2d3733952f428ebd18c297104f0b405dbf64b1",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-mid",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.368181+00:00",
+      "status": "ok",
+      "start_tick": 1.207865666,
+      "request_sha256": "105fd26406e2f4ee0a7231186527f1d359d68997cf8bbfb4b3efe86463944c70",
+      "dispatch_ms": 0.266,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.648,
+      "first_text_ms": 1.658,
+      "done_ms": 1.839,
+      "close_ms": 1.909,
+      "exit_ms": 1.919,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "0cef40cc5bf3426162733a767698de42445297f0f98324492faaab878050c9de",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-no-chance",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.377292+00:00",
+      "status": "ok",
+      "start_tick": 1.216469,
+      "request_sha256": "6c96b05a08d5054c9572d08c05c236559f92e3f1cac8a5f00da0b26ea6528637",
+      "dispatch_ms": 0.062,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.002,
+      "first_text_ms": 1.012,
+      "done_ms": 1.063,
+      "close_ms": 1.082,
+      "exit_ms": 1.087,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5392a393e9818b1bcbbde916e626bb843b8dc8560b6ea0724024c67504c2378e",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-incomplete",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.385090+00:00",
+      "status": "ok",
+      "start_tick": 1.224949458,
+      "request_sha256": "fc9fca3e90d08c6d08ada3dcca88fe7667df92022f77358fe6ec9f102b86cbce",
+      "dispatch_ms": 0.106,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.862,
+      "first_text_ms": 1.873,
+      "done_ms": 2.076,
+      "close_ms": 2.117,
+      "exit_ms": 2.127,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "43aeb52c4e29debf04bb550d0b161c73f82583982e3d63ff68fb677725fa0a9e",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-wrong",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.394238+00:00",
+      "status": "ok",
+      "start_tick": 1.233672833,
+      "request_sha256": "cda180647610c9b4a4ea928041d1840ec8c62e33de272a0ff85445aa21374fbd",
+      "dispatch_ms": 0.075,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.4,
+      "first_text_ms": 1.408,
+      "done_ms": 1.648,
+      "close_ms": 1.707,
+      "exit_ms": 1.718,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "6de214920ac9744aba24f2c9272ce7cfd96967e5fddc5db55c37f0cc9bb002f6",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-daily",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.402819+00:00",
+      "status": "ok",
+      "start_tick": 1.242272666,
+      "request_sha256": "da4b754f5c6bb0852f506ec0c5c9f4c1c9d9b60c062f0ddd06d85b43c437b669",
+      "dispatch_ms": 0.084,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.438,
+      "first_text_ms": 1.446,
+      "done_ms": 1.514,
+      "close_ms": 1.541,
+      "exit_ms": 1.548,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5f7d0b1461aab113ff732605c70e95266162ef29191e3ec9fcc735b6ee88d885",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-outside",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.411434+00:00",
+      "status": "ok",
+      "start_tick": 1.250788958,
+      "request_sha256": "85b9987abb2e11e2d2267cf0e806184be99d644732a3b4f8814f11441190b840",
+      "dispatch_ms": 0.064,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.316,
+      "first_text_ms": 1.323,
+      "done_ms": 1.372,
+      "close_ms": 1.428,
+      "exit_ms": 1.435,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5f7d0b1461aab113ff732605c70e95266162ef29191e3ec9fcc735b6ee88d885",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T08-four",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.420192+00:00",
+      "status": "ok",
+      "start_tick": 1.26035975,
+      "request_sha256": "f4844e1ac6843a861e9c555462702aa887563de1eb7dd953974e32bd23c8dcdc",
+      "dispatch_ms": 0.103,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.511,
+      "first_text_ms": 1.515,
+      "done_ms": 1.599,
+      "close_ms": 1.655,
+      "exit_ms": 1.66,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "1cbd831ca77cfb556303c6c14743225bd49db613f3e3c5c542df28add495c0ea",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T06-seen",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.429697+00:00",
+      "status": "ok",
+      "start_tick": 1.269209291,
+      "request_sha256": "d7be0ea5bb4e6446889d82b7b22d4a16dcb5e9cf49188567cdc6f215ee89018b",
+      "dispatch_ms": 0.08,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.19,
+      "first_text_ms": 1.194,
+      "done_ms": 1.247,
+      "close_ms": 1.266,
+      "exit_ms": 1.271,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5b5315150b98c56e42c70a732e72d6f46adb2a5a15c45a30f43e7c6d16489d8d",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T06-fresh",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.438275+00:00",
+      "status": "ok",
+      "start_tick": 1.277180958,
+      "request_sha256": "77f89129ae2371711d40d21a5d7080f89dde175dd9ff764921eb90ee34bca86c",
+      "dispatch_ms": 0.047,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.899,
+      "first_text_ms": 0.903,
+      "done_ms": 1.047,
+      "close_ms": 1.067,
+      "exit_ms": 1.074,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "3751939be911705fe06f8fdc503ff64450225045ec6cdf668edf09ecad1068f3",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-fluent",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.446192+00:00",
+      "status": "ok",
+      "start_tick": 1.2862585,
+      "request_sha256": "28a61957ca1f457a4e80d2bb7c268b508d4ad24617b4cbd28e29f725b32a059c",
+      "dispatch_ms": 0.105,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.322,
+      "first_text_ms": 1.329,
+      "done_ms": 1.457,
+      "close_ms": 1.475,
+      "exit_ms": 1.48,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "2081cab20ac1a3a870d1c2c6e720b884894910f82f5ae8a5f581f519d9f0a983",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-hard",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.455199+00:00",
+      "status": "ok",
+      "start_tick": 1.294941791,
+      "request_sha256": "0eee399a5d48f5932c7f2144ef5782912863876a1125fac206493577d9904d1c",
+      "dispatch_ms": 0.046,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.092,
+      "first_text_ms": 1.095,
+      "done_ms": 1.139,
+      "close_ms": 1.156,
+      "exit_ms": 1.159,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "d6bfb398120d25461452db14185d787bf6728840452b453730f61b0fef75498e",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-wrong",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.463867+00:00",
+      "status": "ok",
+      "start_tick": 1.303399541,
+      "request_sha256": "567054a1f576cd071f147be3fed1024b220a2d66f69b7792ff084b668f5755b5",
+      "dispatch_ms": 0.036,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.783,
+      "first_text_ms": 0.786,
+      "done_ms": 0.823,
+      "close_ms": 0.845,
+      "exit_ms": 0.85,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "bb34e834eee1757b0ee86b5e8e90896b31ad488376ece34ff69cf86d05de751e",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-forgot",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.471908+00:00",
+      "status": "ok",
+      "start_tick": 1.311428958,
+      "request_sha256": "e9d8a0f601e4697a5fe5171a27b31775579dd0f2d160247cbd847bfa224d6c08",
+      "dispatch_ms": 0.033,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.976,
+      "first_text_ms": 0.979,
+      "done_ms": 1.011,
+      "close_ms": 1.029,
+      "exit_ms": 1.033,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "ae0bbced490615f171cba15fb19765f277281032f46b23f3d563e568761b1d9b",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-stop",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.480264+00:00",
+      "status": "ok",
+      "start_tick": 1.319612125,
+      "request_sha256": "f9903c6876865b0672e665cde68cc8204b2ee3ab3ebf96171a7d677098cbe2c3",
+      "dispatch_ms": 0.025,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.634,
+      "first_text_ms": 0.637,
+      "done_ms": 0.67,
+      "close_ms": 0.69,
+      "exit_ms": 0.694,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "53f5254b290432333a141995152982d71a888f1316e2493f45256be4b48bf9ea",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-alt",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.488197+00:00",
+      "status": "ok",
+      "start_tick": 1.327737375,
+      "request_sha256": "b28f100f1eb216efe2adeabc98e1d83a46745c83a336d825968e1fe54dd0b113",
+      "dispatch_ms": 0.036,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.78,
+      "first_text_ms": 0.784,
+      "done_ms": 0.906,
+      "close_ms": 0.925,
+      "exit_ms": 0.93,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f7a9469c2d220f5d12014c94ebaad28a28b95116173cd9a1685777a24422a61b",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T07-redo",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.496401+00:00",
+      "status": "ok",
+      "start_tick": 1.33521625,
+      "request_sha256": "bee060481d1c447fd9566b2db2ebc0ef8710e75b94a1b4ce7f74fc30e1f9c69f",
+      "dispatch_ms": 0.02,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.805,
+      "first_text_ms": 0.808,
+      "done_ms": 0.93,
+      "close_ms": 0.966,
+      "exit_ms": 0.971,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "52b7d69f2759d34e0bd99564159d02682ce4b0c0dd2b5c52e8386357e8d954e0",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T04-both",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.504228+00:00",
+      "status": "ok",
+      "start_tick": 1.34375325,
+      "request_sha256": "1812fc6f5c41054c973000299a059f99a27c74ea7801b514313f3138f68c555e",
+      "dispatch_ms": 0.088,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.116,
+      "first_text_ms": 1.126,
+      "done_ms": 1.258,
+      "close_ms": 1.294,
+      "exit_ms": 1.301,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "ba496edfda156abe07202e7b096722a903756db6dbe68374bfac04ea5fe80cc4",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T04-left",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.512883+00:00",
+      "status": "ok",
+      "start_tick": 1.352661166,
+      "request_sha256": "a685399d417f8e11fb8ab565015086a9eb0698d42399f630448dccab5afac3cc",
+      "dispatch_ms": 0.132,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.357,
+      "first_text_ms": 1.364,
+      "done_ms": 1.424,
+      "close_ms": 1.472,
+      "exit_ms": 1.478,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "34eef05d8d17b0bf64a2796c338499c59cfc0af252923e3b60d056aa62da6e30",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T04-network",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.521780+00:00",
+      "status": "ok",
+      "start_tick": 1.361666,
+      "request_sha256": "fb4f29607ad72d82c6739e7cb54a7f62f8ec2b249cb3dc3b61d7a9a92e0b0760",
+      "dispatch_ms": 0.113,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.381,
+      "first_text_ms": 1.39,
+      "done_ms": 1.443,
+      "close_ms": 1.464,
+      "exit_ms": 1.471,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "34eef05d8d17b0bf64a2796c338499c59cfc0af252923e3b60d056aa62da6e30",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T04-no-audio",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.530907+00:00",
+      "status": "ok",
+      "start_tick": 1.370746333,
+      "request_sha256": "66c0b2bdad3b8e706c174b6108e1343c5b8acf77e887c63170b027ae55b507f7",
+      "dispatch_ms": 0.092,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.189,
+      "first_text_ms": 1.2,
+      "done_ms": 1.259,
+      "close_ms": 1.286,
+      "exit_ms": 1.294,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "dde8717e3f71c0cafb7893367ebb6bb20efe499ef6347ffac3ac564ed48e49c6",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T09-unmet",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.539930+00:00",
+      "status": "ok",
+      "start_tick": 1.379702,
+      "request_sha256": "4eaf93f8bb9d2d92d882c0d3e2164dfca223d11276f0a163f1e9e1d9caeb3745",
+      "dispatch_ms": 0.084,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.329,
+      "first_text_ms": 1.339,
+      "done_ms": 1.395,
+      "close_ms": 1.446,
+      "exit_ms": 1.456,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5ecbb3dc5a076bbb36fd038e1d23d6db85dec24e05b395713f256cde5f5dc0e9",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T09-fragment",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.548889+00:00",
+      "status": "ok",
+      "start_tick": 1.388520625,
+      "request_sha256": "94abfb05d381e7dc6df0df30e4df4cc9a302779313fc67c924f9fef8a0c82cf7",
+      "dispatch_ms": 0.102,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.376,
+      "first_text_ms": 1.386,
+      "done_ms": 1.613,
+      "close_ms": 1.669,
+      "exit_ms": 1.676,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "e1f55ec4484fe9032be268f2cdc9711c88fe1b6881f27f5c214494b3291a047a",
+      "issues": [],
+      "turn": 2
+    },
+    {
+      "route": "A",
+      "case": "T09",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.557752+00:00",
+      "status": "ok",
+      "start_tick": 1.397459375,
+      "request_sha256": "9e9efbed82073cdb310c5ecc8d8886d2addc416a31f0b6916a756c23eddccc3e",
+      "dispatch_ms": 0.081,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.148,
+      "first_text_ms": 1.155,
+      "done_ms": 1.365,
+      "close_ms": 1.384,
+      "exit_ms": 1.392,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "c9ea861a72e87405c6391c14f4a6874b9eb1c66a1012ca84d88c39b349004f17",
+      "issues": [],
+      "turn": 2
+    }
+  ],
+  "G1": [
+    {
+      "route": "A",
+      "case": "rephrase",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.566783+00:00",
+      "status": "ok",
+      "start_tick": 1.406508,
+      "request_sha256": "873bde20fb9c9e2dc91111176adcac4199d76bc5ddbb93ecc8b849ea13a70cf8",
+      "dispatch_ms": 0.113,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 1.5,
+      "first_text_ms": 1.513,
+      "sentence_ms": 1.586,
+      "before_done": true,
+      "done_ms": 1.604,
+      "close_ms": 1.652,
+      "exit_ms": 1.661,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "a98646d52f1b6e3978a9f5701bf0bff3fe30f01abf2040de3db1390804480393",
+      "issues": [],
+      "turn": 1,
+      "projection": null
+    },
+    {
+      "route": "B",
+      "case": "rephrase",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.575841+00:00",
+      "status": "ok",
+      "start_tick": 1.415566208,
+      "request_sha256": "873bde20fb9c9e2dc91111176adcac4199d76bc5ddbb93ecc8b849ea13a70cf8",
+      "dispatch_ms": 148.467,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 149.486,
+      "first_text_ms": 149.709,
+      "sentence_ms": 149.848,
+      "before_done": true,
+      "done_ms": 149.95,
+      "close_ms": 149.962,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 140.544,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 148.3,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 155.752,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 156.183,
+      "children_cpu_ms": 174.052,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "a98646d52f1b6e3978a9f5701bf0bff3fe30f01abf2040de3db1390804480393",
+      "issues": [],
+      "turn": 1,
+      "projection": null
+    },
+    {
+      "route": "A",
+      "case": "answer",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.738498+00:00",
+      "status": "ok",
+      "start_tick": 1.578414125,
+      "request_sha256": "bb60aee6507f60e073b5da030d07a22b5522f3bf63960855268539cc8e480b9b",
+      "dispatch_ms": 0.021,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.528,
+      "first_text_ms": 0.53,
+      "sentence_ms": 0.548,
+      "before_done": true,
+      "done_ms": 0.555,
+      "close_ms": 0.575,
+      "exit_ms": 0.578,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5a60ea3c6c7ff994e4ad080895b270dadb4727dacbd4f8057747b1a6497fff9f",
+      "issues": [],
+      "turn": 1,
+      "projection": null
+    },
+    {
+      "route": "B",
+      "case": "answer",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.746885+00:00",
+      "status": "ok",
+      "start_tick": 1.586960291,
+      "request_sha256": "bb60aee6507f60e073b5da030d07a22b5522f3bf63960855268539cc8e480b9b",
+      "dispatch_ms": 114.915,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 115.742,
+      "first_text_ms": 115.947,
+      "sentence_ms": 116.113,
+      "before_done": true,
+      "done_ms": 116.188,
+      "close_ms": 116.203,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 108.091,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 114.785,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 121.816,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 122.122,
+      "children_cpu_ms": 141.667,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5a60ea3c6c7ff994e4ad080895b270dadb4727dacbd4f8057747b1a6497fff9f",
+      "issues": [],
+      "turn": 1,
+      "projection": null
+    },
+    {
+      "route": "A",
+      "case": "J04",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.876203+00:00",
+      "status": "ok",
+      "start_tick": 1.715576375,
+      "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+      "dispatch_ms": 0.028,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.43,
+      "first_text_ms": 0.432,
+      "done_ms": 0.458,
+      "close_ms": 0.466,
+      "exit_ms": 0.468,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "829de92f035df9994ba304bf6cec0eae543ff31bdb6493e845fac7aec1b35a63",
+      "issues": [],
+      "turn": 1,
+      "projection": {
+        "items": {
+          "B": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "熟练调取",
+            "interval": 7,
+            "credit": 0,
+            "next_day": 12,
+            "pending": false
+          },
+          "C": {
+            "actual": 0,
+            "independent": 0,
+            "natural": false,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 0,
+            "next_day": 7,
+            "pending": true
+          },
+          "D": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 1,
+            "next_day": 10,
+            "pending": false
+          }
+        },
+        "formal_delta": 1
+      }
+    },
+    {
+      "route": "B",
+      "case": "J04",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:44.883707+00:00",
+      "status": "ok",
+      "start_tick": 1.722642541,
+      "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+      "dispatch_ms": 111.862,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 112.822,
+      "first_text_ms": 113.072,
+      "done_ms": 113.317,
+      "close_ms": 113.332,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 104.845,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 111.727,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 119.073,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 119.384,
+      "children_cpu_ms": 139.415,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "829de92f035df9994ba304bf6cec0eae543ff31bdb6493e845fac7aec1b35a63",
+      "issues": [],
+      "turn": 1,
+      "projection": {
+        "items": {
+          "B": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "熟练调取",
+            "interval": 7,
+            "credit": 0,
+            "next_day": 12,
+            "pending": false
+          },
+          "C": {
+            "actual": 0,
+            "independent": 0,
+            "natural": false,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 0,
+            "next_day": 7,
+            "pending": true
+          },
+          "D": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 1,
+            "next_day": 10,
+            "pending": false
+          }
+        },
+        "formal_delta": 1
+      }
+    },
+    {
+      "route": "A",
+      "case": "J06",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.008928+00:00",
+      "status": "ok",
+      "start_tick": 1.848314,
+      "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+      "dispatch_ms": 0.023,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.418,
+      "first_text_ms": 0.42,
+      "done_ms": 0.445,
+      "close_ms": 0.454,
+      "exit_ms": 0.456,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f9e4fd0d46bd5ea6c354dbb43bbf91cae9575b6ed985c852ee5b05f40168d600",
+      "issues": [],
+      "turn": 1,
+      "projection": {
+        "single": 9,
+        "credit": 1,
+        "formal": 10,
+        "actualSeconds": 4234
+      }
+    },
+    {
+      "route": "B",
+      "case": "J06",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.016539+00:00",
+      "status": "ok",
+      "start_tick": 1.855933416,
+      "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+      "dispatch_ms": 111.134,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 112.039,
+      "first_text_ms": 112.324,
+      "done_ms": 112.56,
+      "close_ms": 112.572,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 103.941,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 111.034,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 118.213,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 118.537,
+      "children_cpu_ms": 139.515,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f9e4fd0d46bd5ea6c354dbb43bbf91cae9575b6ed985c852ee5b05f40168d600",
+      "issues": [],
+      "turn": 1,
+      "projection": {
+        "single": 9,
+        "credit": 1,
+        "formal": 10,
+        "actualSeconds": 4234
+      }
+    },
+    {
+      "route": "B",
+      "case": "rephrase",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.141600+00:00",
+      "status": "ok",
+      "start_tick": 1.981112,
+      "request_sha256": "873bde20fb9c9e2dc91111176adcac4199d76bc5ddbb93ecc8b849ea13a70cf8",
+      "dispatch_ms": 112.192,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 113.095,
+      "first_text_ms": 113.281,
+      "sentence_ms": 113.448,
+      "before_done": true,
+      "done_ms": 113.532,
+      "close_ms": 113.546,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 104.78,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 112.043,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 119.293,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 119.671,
+      "children_cpu_ms": 139.165,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "a98646d52f1b6e3978a9f5701bf0bff3fe30f01abf2040de3db1390804480393",
+      "issues": [],
+      "turn": 2,
+      "projection": null
+    },
+    {
+      "route": "A",
+      "case": "rephrase",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.267573+00:00",
+      "status": "ok",
+      "start_tick": 2.106662166,
+      "request_sha256": "873bde20fb9c9e2dc91111176adcac4199d76bc5ddbb93ecc8b849ea13a70cf8",
+      "dispatch_ms": 0.024,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.502,
+      "first_text_ms": 0.504,
+      "sentence_ms": 0.52,
+      "before_done": true,
+      "done_ms": 0.571,
+      "close_ms": 0.581,
+      "exit_ms": 0.583,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "a98646d52f1b6e3978a9f5701bf0bff3fe30f01abf2040de3db1390804480393",
+      "issues": [],
+      "turn": 2,
+      "projection": null
+    },
+    {
+      "route": "B",
+      "case": "answer",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.275113+00:00",
+      "status": "ok",
+      "start_tick": 2.114077041,
+      "request_sha256": "bb60aee6507f60e073b5da030d07a22b5522f3bf63960855268539cc8e480b9b",
+      "dispatch_ms": 111.602,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 112.426,
+      "first_text_ms": 112.704,
+      "sentence_ms": 112.861,
+      "before_done": true,
+      "done_ms": 112.946,
+      "close_ms": 112.961,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 104.212,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 111.468,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 118.595,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 118.893,
+      "children_cpu_ms": 138.295,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5a60ea3c6c7ff994e4ad080895b270dadb4727dacbd4f8057747b1a6497fff9f",
+      "issues": [],
+      "turn": 2,
+      "projection": null
+    },
+    {
+      "route": "A",
+      "case": "answer",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.399960+00:00",
+      "status": "ok",
+      "start_tick": 2.239153083,
+      "request_sha256": "bb60aee6507f60e073b5da030d07a22b5522f3bf63960855268539cc8e480b9b",
+      "dispatch_ms": 0.027,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.563,
+      "first_text_ms": 0.565,
+      "sentence_ms": 0.587,
+      "before_done": true,
+      "done_ms": 0.601,
+      "close_ms": 0.609,
+      "exit_ms": 0.611,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "5a60ea3c6c7ff994e4ad080895b270dadb4727dacbd4f8057747b1a6497fff9f",
+      "issues": [],
+      "turn": 2,
+      "projection": null
+    },
+    {
+      "route": "B",
+      "case": "J04",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.407640+00:00",
+      "status": "ok",
+      "start_tick": 2.246578291,
+      "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+      "dispatch_ms": 110.666,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 111.46,
+      "first_text_ms": 111.655,
+      "done_ms": 111.951,
+      "close_ms": 111.968,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 103.493,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 110.539,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 117.422,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 117.726,
+      "children_cpu_ms": 136.86,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "829de92f035df9994ba304bf6cec0eae543ff31bdb6493e845fac7aec1b35a63",
+      "issues": [],
+      "turn": 2,
+      "projection": {
+        "items": {
+          "B": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "熟练调取",
+            "interval": 7,
+            "credit": 0,
+            "next_day": 12,
+            "pending": false
+          },
+          "C": {
+            "actual": 0,
+            "independent": 0,
+            "natural": false,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 0,
+            "next_day": 7,
+            "pending": true
+          },
+          "D": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 1,
+            "next_day": 10,
+            "pending": false
+          }
+        },
+        "formal_delta": 1
+      }
+    },
+    {
+      "route": "A",
+      "case": "J04",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.531626+00:00",
+      "status": "ok",
+      "start_tick": 2.371435958,
+      "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+      "dispatch_ms": 0.024,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.479,
+      "first_text_ms": 0.481,
+      "done_ms": 0.58,
+      "close_ms": 0.591,
+      "exit_ms": 0.593,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "829de92f035df9994ba304bf6cec0eae543ff31bdb6493e845fac7aec1b35a63",
+      "issues": [],
+      "turn": 2,
+      "projection": {
+        "items": {
+          "B": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "熟练调取",
+            "interval": 7,
+            "credit": 0,
+            "next_day": 12,
+            "pending": false
+          },
+          "C": {
+            "actual": 0,
+            "independent": 0,
+            "natural": false,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 0,
+            "next_day": 7,
+            "pending": true
+          },
+          "D": {
+            "actual": 1,
+            "independent": 1,
+            "natural": true,
+            "level": "尝试调取",
+            "interval": 3,
+            "credit": 1,
+            "next_day": 10,
+            "pending": false
+          }
+        },
+        "formal_delta": 1
+      }
+    },
+    {
+      "route": "B",
+      "case": "J06",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.539950+00:00",
+      "status": "ok",
+      "start_tick": 2.379203333,
+      "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+      "dispatch_ms": 109.959,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 110.841,
+      "first_text_ms": 111.135,
+      "done_ms": 111.386,
+      "close_ms": 111.402,
+      "bridge": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 102.496,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 109.857,
+        "calls": 1,
+        "frames": 2,
+        "events": 11,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 116.598,
+        "temp_items": 0,
+        "cleaned": true
+      },
+      "exit_ms": 116.902,
+      "children_cpu_ms": 136.862,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f9e4fd0d46bd5ea6c354dbb43bbf91cae9575b6ed985c852ee5b05f40168d600",
+      "issues": [],
+      "turn": 2,
+      "projection": {
+        "single": 9,
+        "credit": 1,
+        "formal": 10,
+        "actualSeconds": 4234
+      }
+    },
+    {
+      "route": "A",
+      "case": "J06",
+      "source": "loopback",
+      "sends": 1,
+      "started": "2026-12-19T09:54:45.663608+00:00",
+      "status": "ok",
+      "start_tick": 2.503158166,
+      "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+      "dispatch_ms": 0.026,
+      "returned": [
+        "deepseek-flash",
+        "loopback"
+      ],
+      "upstream_first_ms": 0.495,
+      "first_text_ms": 0.497,
+      "done_ms": 0.567,
+      "close_ms": 0.577,
+      "exit_ms": 0.58,
+      "children_cpu_ms": 0.0,
+      "children_high_water": 103399424,
+      "loopback_received": 1,
+      "deltas": 2,
+      "output_sha256": "f9e4fd0d46bd5ea6c354dbb43bbf91cae9575b6ed985c852ee5b05f40168d600",
+      "issues": [],
+      "turn": 2,
+      "projection": {
+        "single": 9,
+        "credit": 1,
+        "formal": 10,
+        "actualSeconds": 4234
+      }
+    }
+  ],
+  "G1_ms": {
+    "A": {
+      "dispatch_ms": {
+        "n": 8,
+        "median": 0.025,
+        "max": 0.113
+      },
+      "first_text_ms": {
+        "n": 8,
+        "median": 0.5,
+        "max": 1.513
+      },
+      "exit_ms": {
+        "n": 8,
+        "median": 0.581,
+        "max": 1.661
+      }
+    },
+    "B": {
+      "dispatch_ms": {
+        "n": 8,
+        "median": 111.732,
+        "max": 148.467
+      },
+      "first_text_ms": {
+        "n": 8,
+        "median": 112.888,
+        "max": 149.709
+      },
+      "exit_ms": {
+        "n": 8,
+        "median": 119.138,
+        "max": 156.183
+      }
+    }
+  },
+  "G2": {
+    "A": {
+      "normal": {
+        "route": "A",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:45.671521+00:00",
+        "status": "ok",
+        "start_tick": 2.511303625,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 0.016,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 26.684,
+        "first_text_ms": 26.688,
+        "sentence_ms": 54.35,
+        "before_done": true,
+        "done_ms": 84.401,
+        "close_ms": 84.417,
+        "exit_ms": 84.422,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "3bc7a2708eb55c637affc6ff28289cfc6a0f390eb5da89af2f33d3feb994cfc8",
+        "issues": []
+      },
+      "cuts": [
+        {
+          "boundary": "before",
+          "history": [
+            {
+              "role": "assistant",
+              "content": "While migrating the records, did you"
+            },
+            {
+              "role": "user",
+              "content": "We ran into a problem with duplicate IDs."
+            }
+          ],
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "old": {
+            "route": "A",
+            "case": "T08",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:45.758690+00:00",
+            "status": "cancelled",
+            "start_tick": 2.598141916,
+            "request_sha256": "71a0ff8537b790ea2730b1b87a3ec14f602429b9804b0f5cb1ae9e4b2aee1532",
+            "dispatch_ms": 0.031,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 34.164,
+            "first_text_ms": 34.173,
+            "cancel_ms": 69.276,
+            "close_ms": 69.335,
+            "exit_ms": 69.345,
+            "children_cpu_ms": 0.0,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "peer_observed_close": true,
+            "deltas": 2,
+            "output_sha256": "a5b05f5869e55d3d338fc0181b3deb78489192cac6b75f37a6056065448dba20"
+          },
+          "stale_accepted": false,
+          "next": {
+            "route": "A",
+            "case": "next",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:45.901190+00:00",
+            "status": "ok",
+            "start_tick": 2.741040125,
+            "request_sha256": "abf38f38ff0ea559036c6f4b9452a4fd7c1086b01e897846c087e331c5bbcd98",
+            "dispatch_ms": 0.104,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 1.784,
+            "first_text_ms": 1.798,
+            "done_ms": 1.842,
+            "close_ms": 1.898,
+            "exit_ms": 1.904,
+            "children_cpu_ms": 0.0,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "deltas": 2,
+            "output_sha256": "54f8fdf2b1102859872b1514cc918cd34136d1b3c4590212ea1c1bb01879fddc"
+          }
+        },
+        {
+          "boundary": "after",
+          "history": [
+            {
+              "role": "assistant",
+              "content": "While migrating the records, did you run into a problem"
+            },
+            {
+              "role": "user",
+              "content": "We ran into a problem with duplicate IDs."
+            }
+          ],
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "old": {
+            "route": "A",
+            "case": "T08",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:45.910713+00:00",
+            "status": "cancelled",
+            "start_tick": 2.750324166,
+            "request_sha256": "71a0ff8537b790ea2730b1b87a3ec14f602429b9804b0f5cb1ae9e4b2aee1532",
+            "dispatch_ms": 0.067,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 36.114,
+            "first_text_ms": 36.127,
+            "cancel_ms": 71.199,
+            "close_ms": 71.293,
+            "exit_ms": 71.318,
+            "children_cpu_ms": 0.0,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "peer_observed_close": true,
+            "deltas": 2,
+            "output_sha256": "a5b05f5869e55d3d338fc0181b3deb78489192cac6b75f37a6056065448dba20"
+          },
+          "stale_accepted": false,
+          "next": {
+            "route": "A",
+            "case": "next",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:46.055077+00:00",
+            "status": "ok",
+            "start_tick": 2.895073458,
+            "request_sha256": "6760c03cfe72ee35526376306605b3722bf4120a6be4403fe433a0d00e1274be",
+            "dispatch_ms": 0.102,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 1.436,
+            "first_text_ms": 1.446,
+            "done_ms": 1.503,
+            "close_ms": 1.567,
+            "exit_ms": 1.577,
+            "children_cpu_ms": 0.0,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "deltas": 2,
+            "output_sha256": "54f8fdf2b1102859872b1514cc918cd34136d1b3c4590212ea1c1bb01879fddc"
+          }
+        },
+        {
+          "boundary": "inside",
+          "history": [
+            {
+              "role": "assistant",
+              "content": "While migrating the records, did you run"
+            },
+            {
+              "role": "user",
+              "content": "We ran into a problem with duplicate IDs."
+            }
+          ],
+          "counts": [
+            1,
+            null,
+            0
+          ],
+          "old": {
+            "route": "A",
+            "case": "T08",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:46.064133+00:00",
+            "status": "cancelled",
+            "start_tick": 2.903046708,
+            "request_sha256": "71a0ff8537b790ea2730b1b87a3ec14f602429b9804b0f5cb1ae9e4b2aee1532",
+            "dispatch_ms": 0.051,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 35.167,
+            "first_text_ms": 35.188,
+            "cancel_ms": 68.521,
+            "close_ms": 68.616,
+            "exit_ms": 68.641,
+            "children_cpu_ms": 0.0,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "peer_observed_close": true,
+            "deltas": 2,
+            "output_sha256": "a5b05f5869e55d3d338fc0181b3deb78489192cac6b75f37a6056065448dba20"
+          },
+          "stale_accepted": false,
+          "next": {
+            "route": "A",
+            "case": "next",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:46.207198+00:00",
+            "status": "ok",
+            "start_tick": 3.047083666,
+            "request_sha256": "697179637a9aad60071d44fd1eb33d7a1d69533b1738c771f742e832fcb7f94a",
+            "dispatch_ms": 0.091,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 1.499,
+            "first_text_ms": 1.509,
+            "done_ms": 1.693,
+            "close_ms": 1.72,
+            "exit_ms": 1.727,
+            "children_cpu_ms": 0.0,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "deltas": 2,
+            "output_sha256": "54f8fdf2b1102859872b1514cc918cd34136d1b3c4590212ea1c1bb01879fddc"
+          }
+        }
+      ],
+      "dual": {
+        "interrupted": {
+          "route": "A",
+          "case": "followup",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:46.549811+00:00",
+          "status": "cancelled",
+          "start_tick": 3.390897458,
+          "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+          "dispatch_ms": 1.605,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 34.052,
+          "first_text_ms": 34.077,
+          "cancel_ms": 34.109,
+          "close_ms": 34.228,
+          "exit_ms": 34.251,
+          "loopback_received": 1,
+          "peer_observed_close": true,
+          "deltas": 1,
+          "output_sha256": "97feeda8eb57d56aa1554fa97b3c64dfe8efa91171e71d139e151bd4fd249866"
+        },
+        "continuing": {
+          "route": "A",
+          "case": "pause",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:46.550397+00:00",
+          "status": "ok",
+          "start_tick": 3.3920905,
+          "request_sha256": "be92aeb60f74340cf635413fb1f5df626694b60dddbb8138567cf7e7f8fbf1f0",
+          "dispatch_ms": 0.157,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 52.902,
+          "first_text_ms": 52.918,
+          "sentence_ms": 102.76,
+          "before_done": true,
+          "done_ms": 152.923,
+          "close_ms": 153.031,
+          "exit_ms": 153.046,
+          "loopback_received": 1,
+          "deltas": 2,
+          "output_sha256": "1ddd7568d5d83b98f4edddd666eae104d9bd1bffb2ddccea4f17c84219032594",
+          "issues": []
+        },
+        "overlap_ms": 32.623
+      },
+      "stalled": {
+        "route": "A",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:46.216198+00:00",
+        "status": "cancelled",
+        "start_tick": 3.056104708,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 0.113,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 1.346,
+        "first_text_ms": 1.355,
+        "cancel_ms": 24.9,
+        "close_ms": 25.135,
+        "exit_ms": 25.201,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "peer_observed_close": false,
+        "deltas": 1,
+        "output_sha256": "97feeda8eb57d56aa1554fa97b3c64dfe8efa91171e71d139e151bd4fd249866"
+      }
+    },
+    "B": {
+      "normal": {
+        "route": "B",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:46.713542+00:00",
+        "status": "ok",
+        "start_tick": 3.553685375,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 146.772,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 177.693,
+        "first_text_ms": 177.947,
+        "sentence_ms": 207.995,
+        "before_done": true,
+        "done_ms": 237.928,
+        "close_ms": 237.948,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 139.807,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 146.627,
+          "calls": 1,
+          "frames": 2,
+          "events": 11,
+          "registry": {
+            "scope": true,
+            "sessionData": true,
+            "typertPending": 2,
+            "persistence": false
+          },
+          "exit_code": 0,
+          "reaped_ms": 244.563,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 244.944,
+        "children_cpu_ms": 172.604,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 2,
+        "output_sha256": "3bc7a2708eb55c637affc6ff28289cfc6a0f390eb5da89af2f33d3feb994cfc8",
+        "issues": []
+      },
+      "cuts": [
+        {
+          "boundary": "before",
+          "history": [
+            {
+              "role": "assistant",
+              "content": "While migrating the records, did you"
+            },
+            {
+              "role": "user",
+              "content": "We ran into a problem with duplicate IDs."
+            }
+          ],
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "old": {
+            "route": "B",
+            "case": "T08",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:46.964330+00:00",
+            "status": "cancelled",
+            "start_tick": 3.804189083,
+            "request_sha256": "71a0ff8537b790ea2730b1b87a3ec14f602429b9804b0f5cb1ae9e4b2aee1532",
+            "dispatch_ms": 119.813,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 154.659,
+            "first_text_ms": 154.924,
+            "cancel_ms": 187.915,
+            "close_ms": 187.946,
+            "bridge": {
+              "plugins": [
+                "LlmRuntime",
+                "SessionStore",
+                "PersistedSessionDataService",
+                "SessionProjectionRegistry",
+                "SystemPrompt",
+                "ToolsService",
+                "native-tool-registry",
+                "AgentRegistry",
+                "AgentLoop"
+              ],
+              "probes": {
+                "read": "EPERM",
+                "write": "EPERM",
+                "connect": "EPERM"
+              },
+              "node": "v24.22.3",
+              "providers": [
+                "coach-gate"
+              ],
+              "startup_ms": 112.409,
+              "loop": true,
+              "tools": 0,
+              "parity": true,
+              "ready_ms": 119.627,
+              "exit_code": -9,
+              "reaped_ms": 189.885,
+              "temp_items": 0,
+              "cleaned": true
+            },
+            "exit_ms": 190.199,
+            "children_cpu_ms": 142.761,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "peer_observed_close": true,
+            "deltas": 2,
+            "output_sha256": "a5b05f5869e55d3d338fc0181b3deb78489192cac6b75f37a6056065448dba20"
+          },
+          "stale_accepted": false,
+          "next": {
+            "route": "B",
+            "case": "next",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:47.227657+00:00",
+            "status": "ok",
+            "start_tick": 4.0677415,
+            "request_sha256": "abf38f38ff0ea559036c6f4b9452a4fd7c1086b01e897846c087e331c5bbcd98",
+            "dispatch_ms": 127.011,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 127.863,
+            "first_text_ms": 128.075,
+            "done_ms": 128.299,
+            "close_ms": 128.316,
+            "bridge": {
+              "plugins": [
+                "LlmRuntime",
+                "SessionStore",
+                "PersistedSessionDataService",
+                "SessionProjectionRegistry",
+                "SystemPrompt",
+                "ToolsService",
+                "native-tool-registry",
+                "AgentRegistry",
+                "AgentLoop"
+              ],
+              "probes": {
+                "read": "EPERM",
+                "write": "EPERM",
+                "connect": "EPERM"
+              },
+              "node": "v24.22.3",
+              "providers": [
+                "coach-gate"
+              ],
+              "startup_ms": 119.096,
+              "loop": true,
+              "tools": 0,
+              "parity": true,
+              "ready_ms": 126.872,
+              "calls": 1,
+              "frames": 2,
+              "events": 12,
+              "registry": {
+                "scope": true,
+                "sessionData": true,
+                "typertPending": 2,
+                "persistence": false
+              },
+              "exit_code": 0,
+              "reaped_ms": 133.846,
+              "temp_items": 0,
+              "cleaned": true
+            },
+            "exit_ms": 134.174,
+            "children_cpu_ms": 153.272,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "deltas": 2,
+            "output_sha256": "54f8fdf2b1102859872b1514cc918cd34136d1b3c4590212ea1c1bb01879fddc"
+          }
+        },
+        {
+          "boundary": "after",
+          "history": [
+            {
+              "role": "assistant",
+              "content": "While migrating the records, did you run into a problem"
+            },
+            {
+              "role": "user",
+              "content": "We ran into a problem with duplicate IDs."
+            }
+          ],
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "old": {
+            "route": "B",
+            "case": "T08",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:47.369080+00:00",
+            "status": "cancelled",
+            "start_tick": 4.208768916,
+            "request_sha256": "71a0ff8537b790ea2730b1b87a3ec14f602429b9804b0f5cb1ae9e4b2aee1532",
+            "dispatch_ms": 113.472,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 145.919,
+            "first_text_ms": 146.231,
+            "cancel_ms": 178.278,
+            "close_ms": 178.309,
+            "bridge": {
+              "plugins": [
+                "LlmRuntime",
+                "SessionStore",
+                "PersistedSessionDataService",
+                "SessionProjectionRegistry",
+                "SystemPrompt",
+                "ToolsService",
+                "native-tool-registry",
+                "AgentRegistry",
+                "AgentLoop"
+              ],
+              "probes": {
+                "read": "EPERM",
+                "write": "EPERM",
+                "connect": "EPERM"
+              },
+              "node": "v24.22.3",
+              "providers": [
+                "coach-gate"
+              ],
+              "startup_ms": 106.123,
+              "loop": true,
+              "tools": 0,
+              "parity": true,
+              "ready_ms": 113.35,
+              "exit_code": -9,
+              "reaped_ms": 180.364,
+              "temp_items": 0,
+              "cleaned": true
+            },
+            "exit_ms": 180.686,
+            "children_cpu_ms": 138.27,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "peer_observed_close": true,
+            "deltas": 2,
+            "output_sha256": "a5b05f5869e55d3d338fc0181b3deb78489192cac6b75f37a6056065448dba20"
+          },
+          "stale_accepted": false,
+          "next": {
+            "route": "B",
+            "case": "next",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:47.620854+00:00",
+            "status": "ok",
+            "start_tick": 4.461116333,
+            "request_sha256": "6760c03cfe72ee35526376306605b3722bf4120a6be4403fe433a0d00e1274be",
+            "dispatch_ms": 130.125,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 131.068,
+            "first_text_ms": 131.313,
+            "done_ms": 131.538,
+            "close_ms": 131.551,
+            "bridge": {
+              "plugins": [
+                "LlmRuntime",
+                "SessionStore",
+                "PersistedSessionDataService",
+                "SessionProjectionRegistry",
+                "SystemPrompt",
+                "ToolsService",
+                "native-tool-registry",
+                "AgentRegistry",
+                "AgentLoop"
+              ],
+              "probes": {
+                "read": "EPERM",
+                "write": "EPERM",
+                "connect": "EPERM"
+              },
+              "node": "v24.22.3",
+              "providers": [
+                "coach-gate"
+              ],
+              "startup_ms": 122.119,
+              "loop": true,
+              "tools": 0,
+              "parity": true,
+              "ready_ms": 129.989,
+              "calls": 1,
+              "frames": 2,
+              "events": 12,
+              "registry": {
+                "scope": true,
+                "sessionData": true,
+                "typertPending": 2,
+                "persistence": false
+              },
+              "exit_code": 0,
+              "reaped_ms": 137.225,
+              "temp_items": 0,
+              "cleaned": true
+            },
+            "exit_ms": 137.553,
+            "children_cpu_ms": 159.67,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "deltas": 2,
+            "output_sha256": "54f8fdf2b1102859872b1514cc918cd34136d1b3c4590212ea1c1bb01879fddc"
+          }
+        },
+        {
+          "boundary": "inside",
+          "history": [
+            {
+              "role": "assistant",
+              "content": "While migrating the records, did you run"
+            },
+            {
+              "role": "user",
+              "content": "We ran into a problem with duplicate IDs."
+            }
+          ],
+          "counts": [
+            1,
+            null,
+            0
+          ],
+          "old": {
+            "route": "B",
+            "case": "T08",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:47.765487+00:00",
+            "status": "cancelled",
+            "start_tick": 4.604796708,
+            "request_sha256": "71a0ff8537b790ea2730b1b87a3ec14f602429b9804b0f5cb1ae9e4b2aee1532",
+            "dispatch_ms": 113.854,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 148.731,
+            "first_text_ms": 149.081,
+            "cancel_ms": 183.467,
+            "close_ms": 183.502,
+            "bridge": {
+              "plugins": [
+                "LlmRuntime",
+                "SessionStore",
+                "PersistedSessionDataService",
+                "SessionProjectionRegistry",
+                "SystemPrompt",
+                "ToolsService",
+                "native-tool-registry",
+                "AgentRegistry",
+                "AgentLoop"
+              ],
+              "probes": {
+                "read": "EPERM",
+                "write": "EPERM",
+                "connect": "EPERM"
+              },
+              "node": "v24.22.3",
+              "providers": [
+                "coach-gate"
+              ],
+              "startup_ms": 106.796,
+              "loop": true,
+              "tools": 0,
+              "parity": true,
+              "ready_ms": 113.717,
+              "exit_code": -9,
+              "reaped_ms": 185.516,
+              "temp_items": 0,
+              "cleaned": true
+            },
+            "exit_ms": 185.831,
+            "children_cpu_ms": 136.934,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "peer_observed_close": true,
+            "deltas": 2,
+            "output_sha256": "a5b05f5869e55d3d338fc0181b3deb78489192cac6b75f37a6056065448dba20"
+          },
+          "stale_accepted": false,
+          "next": {
+            "route": "B",
+            "case": "next",
+            "source": "loopback",
+            "sends": 1,
+            "started": "2026-12-19T09:54:48.022947+00:00",
+            "status": "ok",
+            "start_tick": 4.862890166,
+            "request_sha256": "697179637a9aad60071d44fd1eb33d7a1d69533b1738c771f742e832fcb7f94a",
+            "dispatch_ms": 135.05,
+            "returned": [
+              "deepseek-flash",
+              "loopback"
+            ],
+            "upstream_first_ms": 136.092,
+            "first_text_ms": 136.331,
+            "done_ms": 136.54,
+            "close_ms": 136.555,
+            "bridge": {
+              "plugins": [
+                "LlmRuntime",
+                "SessionStore",
+                "PersistedSessionDataService",
+                "SessionProjectionRegistry",
+                "SystemPrompt",
+                "ToolsService",
+                "native-tool-registry",
+                "AgentRegistry",
+                "AgentLoop"
+              ],
+              "probes": {
+                "read": "EPERM",
+                "write": "EPERM",
+                "connect": "EPERM"
+              },
+              "node": "v24.22.3",
+              "providers": [
+                "coach-gate"
+              ],
+              "startup_ms": 127.434,
+              "loop": true,
+              "tools": 0,
+              "parity": true,
+              "ready_ms": 134.887,
+              "calls": 1,
+              "frames": 2,
+              "events": 12,
+              "registry": {
+                "scope": true,
+                "sessionData": true,
+                "typertPending": 2,
+                "persistence": false
+              },
+              "exit_code": 0,
+              "reaped_ms": 142.201,
+              "temp_items": 0,
+              "cleaned": true
+            },
+            "exit_ms": 142.58,
+            "children_cpu_ms": 162.83,
+            "children_high_water": 103399424,
+            "loopback_received": 1,
+            "deltas": 2,
+            "output_sha256": "54f8fdf2b1102859872b1514cc918cd34136d1b3c4590212ea1c1bb01879fddc"
+          }
+        }
+      ],
+      "dual": {
+        "interrupted": {
+          "route": "B",
+          "case": "followup",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:48.619660+00:00",
+          "status": "cancelled",
+          "start_tick": 5.460682875,
+          "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+          "dispatch_ms": 153.959,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 183.014,
+          "first_text_ms": 183.328,
+          "cancel_ms": 183.343,
+          "close_ms": 183.368,
+          "bridge": {
+            "plugins": [
+              "LlmRuntime",
+              "SessionStore",
+              "PersistedSessionDataService",
+              "SessionProjectionRegistry",
+              "SystemPrompt",
+              "ToolsService",
+              "native-tool-registry",
+              "AgentRegistry",
+              "AgentLoop"
+            ],
+            "probes": {
+              "read": "EPERM",
+              "write": "EPERM",
+              "connect": "EPERM"
+            },
+            "node": "v24.22.3",
+            "providers": [
+              "coach-gate"
+            ],
+            "startup_ms": 145.25,
+            "loop": true,
+            "tools": 0,
+            "parity": true,
+            "ready_ms": 153.684,
+            "exit_code": -9,
+            "reaped_ms": 185.176,
+            "temp_items": 0,
+            "cleaned": true
+          },
+          "exit_ms": 185.448,
+          "loopback_received": 1,
+          "peer_observed_close": true,
+          "deltas": 1,
+          "output_sha256": "97feeda8eb57d56aa1554fa97b3c64dfe8efa91171e71d139e151bd4fd249866"
+        },
+        "continuing": {
+          "route": "B",
+          "case": "pause",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:48.620217+00:00",
+          "status": "ok",
+          "start_tick": 5.461867,
+          "request_sha256": "be92aeb60f74340cf635413fb1f5df626694b60dddbb8138567cf7e7f8fbf1f0",
+          "dispatch_ms": 152.878,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 203.554,
+          "first_text_ms": 203.837,
+          "sentence_ms": 254.052,
+          "before_done": true,
+          "done_ms": 303.932,
+          "close_ms": 303.96,
+          "bridge": {
+            "plugins": [
+              "LlmRuntime",
+              "SessionStore",
+              "PersistedSessionDataService",
+              "SessionProjectionRegistry",
+              "SystemPrompt",
+              "ToolsService",
+              "native-tool-registry",
+              "AgentRegistry",
+              "AgentLoop"
+            ],
+            "probes": {
+              "read": "EPERM",
+              "write": "EPERM",
+              "connect": "EPERM"
+            },
+            "node": "v24.22.3",
+            "providers": [
+              "coach-gate"
+            ],
+            "startup_ms": 144.557,
+            "loop": true,
+            "tools": 0,
+            "parity": true,
+            "ready_ms": 152.368,
+            "calls": 1,
+            "frames": 2,
+            "events": 11,
+            "registry": {
+              "scope": true,
+              "sessionData": true,
+              "typertPending": 2,
+              "persistence": false
+            },
+            "exit_code": 0,
+            "reaped_ms": 316.465,
+            "temp_items": 0,
+            "cleaned": true
+          },
+          "exit_ms": 316.805,
+          "loopback_received": 1,
+          "deltas": 2,
+          "output_sha256": "1ddd7568d5d83b98f4edddd666eae104d9bd1bffb2ddccea4f17c84219032594",
+          "issues": []
+        },
+        "overlap_ms": 29.306
+      },
+      "stalled": {
+        "route": "B",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:48.172354+00:00",
+        "status": "cancelled",
+        "start_tick": 5.012344666,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 112.065,
+        "returned": [
+          "deepseek-flash",
+          "loopback"
+        ],
+        "upstream_first_ms": 113.179,
+        "first_text_ms": 113.357,
+        "cancel_ms": 136.353,
+        "close_ms": 136.455,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 104.386,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 111.943,
+          "exit_code": -9,
+          "reaped_ms": 138.093,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 138.358,
+        "children_cpu_ms": 133.872,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "peer_observed_close": false,
+        "deltas": 1,
+        "output_sha256": "97feeda8eb57d56aa1554fa97b3c64dfe8efa91171e71d139e151bd4fd249866"
+      }
+    }
+  },
+  "G3": {
+    "A": [
+      {
+        "first": {
+          "route": "A",
+          "case": "T07-fluent",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:48.948889+00:00",
+          "status": "timeout",
+          "start_tick": 5.788224375,
+          "request_sha256": "28a61957ca1f457a4e80d2bb7c268b508d4ad24617b4cbd28e29f725b32a059c",
+          "dispatch_ms": 0.035,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 0.612,
+          "first_text_ms": 0.615,
+          "close_ms": 56.723,
+          "exit_ms": 56.738,
+          "children_cpu_ms": 0.0,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 1,
+          "output_sha256": "d451be8b3a4384b31240cafbd1de8342b494b67acfc13c4d490a7cd39e42d95b"
+        },
+        "retry": {
+          "route": "A",
+          "case": "T07-fluent",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.015237+00:00",
+          "status": "ok",
+          "start_tick": 5.854732916,
+          "request_sha256": "28a61957ca1f457a4e80d2bb7c268b508d4ad24617b4cbd28e29f725b32a059c",
+          "dispatch_ms": 0.049,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 0.79,
+          "first_text_ms": 0.797,
+          "done_ms": 0.905,
+          "close_ms": 0.937,
+          "exit_ms": 0.942,
+          "children_cpu_ms": 0.0,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 2,
+          "output_sha256": "2081cab20ac1a3a870d1c2c6e720b884894910f82f5ae8a5f581f519d9f0a983",
+          "issues": []
+        },
+        "writes": {
+          "before_retry": 0,
+          "late_before": 0,
+          "wrong_source": 0,
+          "adopted": 1,
+          "duplicate": 0,
+          "late_after": 0
+        }
+      },
+      {
+        "first": {
+          "route": "A",
+          "case": "J06",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.025583+00:00",
+          "status": "missing_done",
+          "start_tick": 5.864995916,
+          "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+          "dispatch_ms": 0.035,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 0.621,
+          "first_text_ms": 0.624,
+          "close_ms": 0.664,
+          "exit_ms": 0.67,
+          "children_cpu_ms": 0.0,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 1,
+          "output_sha256": "fcfdfed5b320e19406951f5f2f69c49b8ecc1321a125d760d984f2c15f03209e"
+        },
+        "retry": {
+          "route": "A",
+          "case": "J06",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.035054+00:00",
+          "status": "ok",
+          "start_tick": 5.874671208,
+          "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+          "dispatch_ms": 0.056,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 0.75,
+          "first_text_ms": 0.753,
+          "done_ms": 0.883,
+          "close_ms": 0.902,
+          "exit_ms": 0.913,
+          "children_cpu_ms": 0.0,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 2,
+          "output_sha256": "f9e4fd0d46bd5ea6c354dbb43bbf91cae9575b6ed985c852ee5b05f40168d600",
+          "issues": []
+        },
+        "writes": {
+          "before_retry": 0,
+          "late_before": 0,
+          "wrong_source": 0,
+          "adopted": 1,
+          "duplicate": 0,
+          "late_after": 0
+        }
+      }
+    ],
+    "B": [
+      {
+        "first": {
+          "route": "B",
+          "case": "T07-fluent",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.046026+00:00",
+          "status": "timeout",
+          "start_tick": 5.885329541,
+          "request_sha256": "28a61957ca1f457a4e80d2bb7c268b508d4ad24617b4cbd28e29f725b32a059c",
+          "dispatch_ms": 137.319,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 138.665,
+          "first_text_ms": 138.884,
+          "close_ms": 194.965,
+          "bridge": {
+            "plugins": [
+              "LlmRuntime",
+              "SessionStore",
+              "PersistedSessionDataService",
+              "SessionProjectionRegistry",
+              "SystemPrompt",
+              "ToolsService",
+              "native-tool-registry",
+              "AgentRegistry",
+              "AgentLoop"
+            ],
+            "probes": {
+              "read": "EPERM",
+              "write": "EPERM",
+              "connect": "EPERM"
+            },
+            "node": "v24.22.3",
+            "providers": [
+              "coach-gate"
+            ],
+            "startup_ms": 129.186,
+            "loop": true,
+            "tools": 0,
+            "parity": true,
+            "ready_ms": 137.142,
+            "exit_code": -9,
+            "reaped_ms": 196.989,
+            "temp_items": 0,
+            "cleaned": true
+          },
+          "exit_ms": 197.337,
+          "children_cpu_ms": 163.065,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 1,
+          "output_sha256": "d451be8b3a4384b31240cafbd1de8342b494b67acfc13c4d490a7cd39e42d95b"
+        },
+        "retry": {
+          "route": "B",
+          "case": "T07-fluent",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.249798+00:00",
+          "status": "ok",
+          "start_tick": 6.089196333,
+          "request_sha256": "28a61957ca1f457a4e80d2bb7c268b508d4ad24617b4cbd28e29f725b32a059c",
+          "dispatch_ms": 118.283,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 119.071,
+          "first_text_ms": 119.468,
+          "done_ms": 119.693,
+          "close_ms": 119.706,
+          "bridge": {
+            "plugins": [
+              "LlmRuntime",
+              "SessionStore",
+              "PersistedSessionDataService",
+              "SessionProjectionRegistry",
+              "SystemPrompt",
+              "ToolsService",
+              "native-tool-registry",
+              "AgentRegistry",
+              "AgentLoop"
+            ],
+            "probes": {
+              "read": "EPERM",
+              "write": "EPERM",
+              "connect": "EPERM"
+            },
+            "node": "v24.22.3",
+            "providers": [
+              "coach-gate"
+            ],
+            "startup_ms": 110.545,
+            "loop": true,
+            "tools": 0,
+            "parity": true,
+            "ready_ms": 118.158,
+            "calls": 1,
+            "frames": 2,
+            "events": 11,
+            "registry": {
+              "scope": true,
+              "sessionData": true,
+              "typertPending": 2,
+              "persistence": false
+            },
+            "exit_code": 0,
+            "reaped_ms": 125.264,
+            "temp_items": 0,
+            "cleaned": true
+          },
+          "exit_ms": 125.559,
+          "children_cpu_ms": 144.586,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 2,
+          "output_sha256": "2081cab20ac1a3a870d1c2c6e720b884894910f82f5ae8a5f581f519d9f0a983",
+          "issues": []
+        },
+        "writes": {
+          "before_retry": 0,
+          "late_before": 0,
+          "wrong_source": 0,
+          "adopted": 1,
+          "duplicate": 0,
+          "late_after": 0
+        }
+      },
+      {
+        "first": {
+          "route": "B",
+          "case": "J06",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.383639+00:00",
+          "status": "missing_done",
+          "start_tick": 6.222862375,
+          "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+          "dispatch_ms": 110.455,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 111.437,
+          "first_text_ms": 111.656,
+          "close_ms": 111.689,
+          "bridge": {
+            "plugins": [
+              "LlmRuntime",
+              "SessionStore",
+              "PersistedSessionDataService",
+              "SessionProjectionRegistry",
+              "SystemPrompt",
+              "ToolsService",
+              "native-tool-registry",
+              "AgentRegistry",
+              "AgentLoop"
+            ],
+            "probes": {
+              "read": "EPERM",
+              "write": "EPERM",
+              "connect": "EPERM"
+            },
+            "node": "v24.22.3",
+            "providers": [
+              "coach-gate"
+            ],
+            "startup_ms": 103.494,
+            "loop": true,
+            "tools": 0,
+            "parity": true,
+            "ready_ms": 110.343,
+            "exit_code": -9,
+            "reaped_ms": 113.292,
+            "temp_items": 0,
+            "cleaned": true
+          },
+          "exit_ms": 113.545,
+          "children_cpu_ms": 133.982,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 1,
+          "output_sha256": "fcfdfed5b320e19406951f5f2f69c49b8ecc1321a125d760d984f2c15f03209e"
+        },
+        "retry": {
+          "route": "B",
+          "case": "J06",
+          "source": "loopback",
+          "sends": 1,
+          "started": "2026-12-19T09:54:49.503465+00:00",
+          "status": "ok",
+          "start_tick": 6.343442625,
+          "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+          "dispatch_ms": 111.157,
+          "returned": [
+            "deepseek-flash",
+            "loopback"
+          ],
+          "upstream_first_ms": 112.469,
+          "first_text_ms": 112.747,
+          "done_ms": 113.0,
+          "close_ms": 113.021,
+          "bridge": {
+            "plugins": [
+              "LlmRuntime",
+              "SessionStore",
+              "PersistedSessionDataService",
+              "SessionProjectionRegistry",
+              "SystemPrompt",
+              "ToolsService",
+              "native-tool-registry",
+              "AgentRegistry",
+              "AgentLoop"
+            ],
+            "probes": {
+              "read": "EPERM",
+              "write": "EPERM",
+              "connect": "EPERM"
+            },
+            "node": "v24.22.3",
+            "providers": [
+              "coach-gate"
+            ],
+            "startup_ms": 103.895,
+            "loop": true,
+            "tools": 0,
+            "parity": true,
+            "ready_ms": 111.0,
+            "calls": 1,
+            "frames": 2,
+            "events": 11,
+            "registry": {
+              "scope": true,
+              "sessionData": true,
+              "typertPending": 2,
+              "persistence": false
+            },
+            "exit_code": 0,
+            "reaped_ms": 118.657,
+            "temp_items": 0,
+            "cleaned": true
+          },
+          "exit_ms": 118.956,
+          "children_cpu_ms": 139.754,
+          "children_high_water": 103399424,
+          "loopback_received": 1,
+          "deltas": 2,
+          "output_sha256": "f9e4fd0d46bd5ea6c354dbb43bbf91cae9575b6ed985c852ee5b05f40168d600",
+          "issues": []
+        },
+        "writes": {
+          "before_retry": 0,
+          "late_before": 0,
+          "wrong_source": 0,
+          "adopted": 1,
+          "duplicate": 0,
+          "late_after": 0
+        }
+      }
+    ]
+  },
+  "G4": {
+    "A": [
+      {
+        "route": "A",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:49.630199+00:00",
+        "status": "rate_limited",
+        "start_tick": 6.470052708,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 0.028,
+        "close_ms": 0.461,
+        "exit_ms": 0.465,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "A",
+        "case": "J04",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:49.638359+00:00",
+        "status": "rate_limited",
+        "start_tick": 6.477997041,
+        "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+        "dispatch_ms": 0.032,
+        "close_ms": 0.4,
+        "exit_ms": 0.404,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "A",
+        "case": "J06",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:49.645807+00:00",
+        "status": "rate_limited",
+        "start_tick": 6.484774416,
+        "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+        "dispatch_ms": 0.019,
+        "close_ms": 0.364,
+        "exit_ms": 0.368,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      }
+    ],
+    "B": [
+      {
+        "route": "B",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:49.652844+00:00",
+        "status": "rate_limited",
+        "start_tick": 6.492626333,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 112.836,
+        "close_ms": 113.801,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 105.379,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 112.682,
+          "exit_code": -9,
+          "reaped_ms": 115.289,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 115.523,
+        "children_cpu_ms": 134.524,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "B",
+        "case": "J04",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:49.773851+00:00",
+        "status": "rate_limited",
+        "start_tick": 6.61349225,
+        "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+        "dispatch_ms": 108.874,
+        "close_ms": 109.719,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 101.458,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 108.738,
+          "exit_code": -9,
+          "reaped_ms": 111.187,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 111.415,
+        "children_cpu_ms": 129.481,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "B",
+        "case": "J06",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T09:54:49.890882+00:00",
+        "status": "rate_limited",
+        "start_tick": 6.730782041,
+        "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+        "dispatch_ms": 110.101,
+        "close_ms": 110.988,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 102.66,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 109.989,
+          "exit_code": -9,
+          "reaped_ms": 112.485,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 112.722,
+        "children_cpu_ms": 131.685,
+        "children_high_water": 103399424,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "mode": "real DeepSeek API, interrupted stream and retry",
+  "at": "2026-12-19T13:24:57.312369+00:00",
+  "routes": [
+    "A",
+    "B"
+  ],
+  "cases": [
+    "T07-fluent",
+    "J06"
+  ],
+  "runs": [
+    {
+      "route": "A",
+      "case": "T07-fluent",
+      "first_status": "cancelled",
+      "retry_status": "ok",
+      "first_exit_ms": 842.11,
+      "retry_exit_ms": 1515.524,
+      "first_usage": null,
+      "retry_usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 36,
+        "total_tokens": 253,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 217
+      },
+      "retry_cost_estimate_cny": [
+        0.000361,
+        0.000722
+      ],
+      "writes": {
+        "before_retry": 0,
+        "wrong_source": 0,
+        "accepted": 1,
+        "duplicate": 0,
+        "late_after": 0
+      },
+      "partial_output_sha256": "a653cbcc827997d90bdf072628f6857452c230857dad1b536aad7fbabb7bb1de",
+      "retry_output_sha256": "564d886714c1a3fea03e39ad534170d33e438d85b5e540c79e182240e3656c7c",
+      "retry_issues": []
+    },
+    {
+      "route": "A",
+      "case": "J06",
+      "first_status": "cancelled",
+      "retry_status": "ok",
+      "first_exit_ms": 1445.257,
+      "retry_exit_ms": 2770.252,
+      "first_usage": null,
+      "retry_usage": {
+        "prompt_tokens": 429,
+        "completion_tokens": 285,
+        "total_tokens": 714,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 173
+      },
+      "retry_cost_estimate_cny": [
+        0.00131812,
+        0.00263624
+      ],
+      "writes": {
+        "before_retry": 0,
+        "wrong_source": 0,
+        "accepted": 1,
+        "duplicate": 0,
+        "late_after": 0
+      },
+      "partial_output_sha256": "a653cbcc827997d90bdf072628f6857452c230857dad1b536aad7fbabb7bb1de",
+      "retry_output_sha256": "34735dd6abb7f6d73c655e65cdadebbd97c01ca1d0e971f60788615bb1cc2a05",
+      "retry_issues": [
+        "J06.last 与样本事实、引用或预期不符"
+      ]
+    },
+    {
+      "route": "B",
+      "case": "T07-fluent",
+      "first_status": "cancelled",
+      "retry_status": "ok",
+      "first_exit_ms": 1783.144,
+      "retry_exit_ms": 2479.349,
+      "first_usage": null,
+      "retry_usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 43,
+        "total_tokens": 260,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 217
+      },
+      "retry_cost_estimate_cny": [
+        0.000389,
+        0.000778
+      ],
+      "writes": {
+        "before_retry": 0,
+        "wrong_source": 0,
+        "accepted": 1,
+        "duplicate": 0,
+        "late_after": 0
+      },
+      "partial_output_sha256": "a653cbcc827997d90bdf072628f6857452c230857dad1b536aad7fbabb7bb1de",
+      "retry_output_sha256": "7d64ac15f93e3abb25446b3b08fbd3ea86888e2617a66b328c5ae05618172533",
+      "retry_issues": []
+    },
+    {
+      "route": "B",
+      "case": "J06",
+      "first_status": "cancelled",
+      "retry_status": "ok",
+      "first_exit_ms": 1326.45,
+      "retry_exit_ms": 2300.653,
+      "first_usage": null,
+      "retry_usage": {
+        "prompt_tokens": 429,
+        "completion_tokens": 272,
+        "total_tokens": 701,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 173
+      },
+      "retry_cost_estimate_cny": [
+        0.00126612,
+        0.00253224
+      ],
+      "writes": {
+        "before_retry": 0,
+        "wrong_source": 0,
+        "accepted": 1,
+        "duplicate": 0,
+        "late_after": 0
+      },
+      "partial_output_sha256": "a653cbcc827997d90bdf072628f6857452c230857dad1b536aad7fbabb7bb1de",
+      "retry_output_sha256": "48c3663d41491584537ea721518f8f6b4fb83a427b7759f778e5b2d218b6b777",
+      "retry_issues": [
+        "J06.last 与样本事实、引用或预期不符"
+      ]
+    }
+  ]
+}

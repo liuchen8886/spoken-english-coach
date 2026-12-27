@@ -1,0 +1,237 @@
+{
+  "scope": "synthetic markers only; all offsets are media time, not latency",
+  "node": "v26.4.0",
+  "questions": {
+    "normal": "What did you change in the import service?",
+    "negation": "Why didn't the retry fix the issue?",
+    "technical": "How did you validate the UTF-8 payload in PostgreSQL?",
+    "prompted": "While migrating the records, did you run into a problem with the schema?"
+  },
+  "wordEndsMs": [
+    280,
+    760,
+    880,
+    1360,
+    1560,
+    1760,
+    2000,
+    2240,
+    2360,
+    2800,
+    3000,
+    3120,
+    3680
+  ],
+  "t08": [
+    {
+      "id": "before",
+      "stopMs": 1760,
+      "confirmedMs": 1760,
+      "finalConfirmation": true,
+      "flushedMs": 1920,
+      "cancelledLocally": true,
+      "staleAccepted": {
+        "sentence": false,
+        "frame": false,
+        "acknowledgement": false,
+        "cancellation": false
+      },
+      "betaRenderedMs": 3680,
+      "spansMs": {
+        "assistantConfirmed": [
+          3240,
+          5000
+        ],
+        "userFixture": [
+          5000,
+          8000
+        ]
+      },
+      "actual": 1,
+      "independent": 1,
+      "credit": 1,
+      "history": [
+        {
+          "role": "assistant",
+          "content": "While migrating the records, did you"
+        },
+        {
+          "role": "user",
+          "content": "We ran into a problem with duplicate IDs."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "stopMs": 2800,
+      "confirmedMs": 2800,
+      "finalConfirmation": true,
+      "flushedMs": 880,
+      "cancelledLocally": true,
+      "staleAccepted": {
+        "sentence": false,
+        "frame": false,
+        "acknowledgement": false,
+        "cancellation": false
+      },
+      "betaRenderedMs": 3680,
+      "spansMs": {
+        "assistantConfirmed": [
+          2200,
+          5000
+        ],
+        "userFixture": [
+          5000,
+          8000
+        ]
+      },
+      "actual": 1,
+      "independent": 0,
+      "credit": 0,
+      "history": [
+        {
+          "role": "assistant",
+          "content": "While migrating the records, did you run into a problem"
+        },
+        {
+          "role": "user",
+          "content": "We ran into a problem with duplicate IDs."
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "stopMs": 2160,
+      "confirmedMs": 2040,
+      "finalConfirmation": false,
+      "flushedMs": 1520,
+      "cancelledLocally": true,
+      "staleAccepted": {
+        "sentence": false,
+        "frame": false,
+        "acknowledgement": false,
+        "cancellation": false
+      },
+      "betaRenderedMs": 3680,
+      "spansMs": {
+        "assistantConfirmed": [
+          2840,
+          4880
+        ],
+        "userFixture": [
+          5000,
+          8000
+        ]
+      },
+      "actual": 1,
+      "independent": null,
+      "credit": 0,
+      "history": [
+        {
+          "role": "assistant",
+          "content": "While migrating the records, did you run"
+        },
+        {
+          "role": "user",
+          "content": "We ran into a problem with duplicate IDs."
+        }
+      ]
+    }
+  ],
+  "fullTextMismatches": [
+    "before",
+    "inside"
+  ],
+  "chrome": {
+    "version": "Google Chrome 159.0.8154.108",
+    "sampleRate": 24000,
+    "turns": [
+      {
+        "cutSample": 42240,
+        "oldEndExclusive": 42240,
+        "nextStart": 114240,
+        "samplesPerLane": 131520,
+        "wrongA": 0,
+        "wrongB": 0
+      },
+      {
+        "cutSample": 67200,
+        "oldEndExclusive": 67200,
+        "nextStart": 139200,
+        "samplesPerLane": 156480,
+        "wrongA": 0,
+        "wrongB": 0
+      },
+      {
+        "cutSample": 51840,
+        "oldEndExclusive": 51840,
+        "nextStart": 123840,
+        "samplesPerLane": 141120,
+        "wrongA": 0,
+        "wrongB": 0
+      }
+    ],
+    "speeds": [
+      {
+        "speed": 0.8,
+        "sourceSamples": 28800,
+        "nonzeroSamples": 36000
+      },
+      {
+        "speed": 1.2,
+        "sourceSamples": 28800,
+        "nonzeroSamples": 24000
+      }
+    ],
+    "edgeProbe": {
+      "requestedMs": 2799,
+      "requested": 67176,
+      "cutSample": 67200,
+      "oldEndExclusive": 67200,
+      "nextStart": 139200,
+      "samplesPerLane": 156480,
+      "wrongA": 24,
+      "wrongB": 0,
+      "extraSamples": 24
+    }
+  },
+  "capture": {
+    "stepMs": 40,
+    "bytes": 1280,
+    "frames": 53,
+    "silent": 10,
+    "firstSegmentBytes": 64000,
+    "framesAtFirstSeal": 50,
+    "tailBytes": 3840,
+    "bytesRecoveredBeforeTailRegistration": 64000,
+    "bytesRecoveredAfterTailRegistration": 67840,
+    "missingSegments": [
+      1
+    ],
+    "corruptSegments": [
+      1
+    ],
+    "timeChecksMs": [
+      {
+        "offset": 300000,
+        "retainBytes": 1280
+      },
+      {
+        "offset": 300040,
+        "retainBytes": 1280
+      },
+      {
+        "offset": 479960,
+        "retainBytes": 1280
+      },
+      {
+        "offset": 479961,
+        "retainBytes": 1248
+      },
+      {
+        "offset": 480000,
+        "retainBytes": 0
+      }
+    ]
+  }
+}

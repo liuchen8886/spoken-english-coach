@@ -26,7 +26,6 @@
       "examples/source/words.js",
       "index.html",
       "progress.js",
-      "spec.md",
       "topics.js",
       "training.css",
       "ui.css",
@@ -70,8 +69,7 @@
       "context/provenance.md",
       "context/source-context.md",
       "DESIGN.md",
-      "examples/source/spec.md",
-      "spec.md"
+      "examples/source/spec.md"
     ]
   },
   "screens": [

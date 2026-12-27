@@ -1,0 +1,60 @@
+{
+  "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+  "task_status": "COMPLETED",
+  "audio_bytes": 2922370,
+  "chunks": 914,
+  "sentence_count": 7,
+  "first_sentence_begin_ms": 300,
+  "last_sentence_end_ms": 88010,
+  "sentences": [
+    {
+      "index": 0,
+      "begin_ms": 300,
+      "end_ms": 7140,
+      "text": "At the beginning, the host gave a prologue of this episode.",
+      "words": 11
+    },
+    {
+      "index": 1,
+      "begin_ms": 8500,
+      "end_ms": 13770,
+      "text": "It describes that there were a lot.",
+      "words": 7
+    },
+    {
+      "index": 2,
+      "begin_ms": 17490,
+      "end_ms": 38140,
+      "text": "Transport disruption nowadays and gave some situation and reasons for them. And then the parallax got started. The parague is between a woman and a man.",
+      "words": 26
+    },
+    {
+      "index": 3,
+      "begin_ms": 38540,
+      "end_ms": 51480,
+      "text": "The woman is on her way going to the shops, but the transport she planned to take was disrupted.",
+      "words": 19
+    },
+    {
+      "index": 4,
+      "begin_ms": 51690,
+      "end_ms": 65240,
+      "text": "And then she asked the man for some advices and the man gives a sorry correction. And the man gave two options for her.",
+      "words": 24
+    },
+    {
+      "index": 5,
+      "begin_ms": 65540,
+      "end_ms": 78740,
+      "text": "The one is to take the express bus to a nearby station and then walk to the destination from there.",
+      "words": 20
+    },
+    {
+      "index": 6,
+      "begin_ms": 79540,
+      "end_ms": 88010,
+      "text": "And the second one is to take the replacement bus, which can stop at all stations.",
+      "words": 16
+    }
+  ]
+}

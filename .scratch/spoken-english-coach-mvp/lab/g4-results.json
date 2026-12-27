@@ -1,0 +1,248 @@
+{
+  "mode": "simulated 429 plus maintenance metrics",
+  "runs": {
+    "A": [
+      {
+        "route": "A",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T13:27:53.382289+00:00",
+        "status": "rate_limited",
+        "start_tick": 0.043264583,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 0.027,
+        "close_ms": 0.594,
+        "exit_ms": 0.599,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "A",
+        "case": "J04",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T13:27:53.391984+00:00",
+        "status": "rate_limited",
+        "start_tick": 0.051131208,
+        "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+        "dispatch_ms": 0.032,
+        "close_ms": 0.406,
+        "exit_ms": 0.409,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "A",
+        "case": "J06",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T13:27:53.399796+00:00",
+        "status": "rate_limited",
+        "start_tick": 0.058405541,
+        "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+        "dispatch_ms": 0.014,
+        "close_ms": 0.348,
+        "exit_ms": 0.351,
+        "children_cpu_ms": 0.0,
+        "children_high_water": 0,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      }
+    ],
+    "B": [
+      {
+        "route": "B",
+        "case": "followup",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T13:27:53.406966+00:00",
+        "status": "rate_limited",
+        "start_tick": 0.065024625,
+        "request_sha256": "e0ea3eb8598b05bd157ec58038d0a87c34f2d741c1938429dad56b5080abd4d6",
+        "dispatch_ms": 161.487,
+        "close_ms": 162.481,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 151.991,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 159.004,
+          "exit_code": -9,
+          "reaped_ms": 161.753,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 164.358,
+        "children_cpu_ms": 172.216,
+        "children_high_water": 102006784,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "B",
+        "case": "J04",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T13:27:53.575599+00:00",
+        "status": "rate_limited",
+        "start_tick": 0.235075541,
+        "request_sha256": "d2bae17482455d63c52230b964c0400a3c05ebd8aa2641ed6a4a75df3f0b576b",
+        "dispatch_ms": 114.22,
+        "close_ms": 115.098,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 106.433,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 114.107,
+          "exit_code": -9,
+          "reaped_ms": 116.648,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 116.876,
+        "children_cpu_ms": 136.951,
+        "children_high_water": 102678528,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "route": "B",
+        "case": "J06",
+        "source": "loopback",
+        "sends": 1,
+        "started": "2026-12-19T13:27:53.698277+00:00",
+        "status": "rate_limited",
+        "start_tick": 0.357290541,
+        "request_sha256": "3085e5e0a7b2816d23a3bc13778c7f5b8af5462d13e9b8fbd6daea7c116bca02",
+        "dispatch_ms": 110.961,
+        "close_ms": 111.777,
+        "bridge": {
+          "plugins": [
+            "LlmRuntime",
+            "SessionStore",
+            "PersistedSessionDataService",
+            "SessionProjectionRegistry",
+            "SystemPrompt",
+            "ToolsService",
+            "native-tool-registry",
+            "AgentRegistry",
+            "AgentLoop"
+          ],
+          "probes": {
+            "read": "EPERM",
+            "write": "EPERM",
+            "connect": "EPERM"
+          },
+          "node": "v24.22.3",
+          "providers": [
+            "coach-gate"
+          ],
+          "startup_ms": 103.55,
+          "loop": true,
+          "tools": 0,
+          "parity": true,
+          "ready_ms": 110.853,
+          "exit_code": -9,
+          "reaped_ms": 113.204,
+          "temp_items": 0,
+          "cleaned": true
+        },
+        "exit_ms": 113.422,
+        "children_cpu_ms": 132.628,
+        "children_high_water": 102678528,
+        "loopback_received": 1,
+        "deltas": 0,
+        "output_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      }
+    ]
+  },
+  "maintenance": {
+    "python_direct_files": [
+      "gateway.py",
+      "trials.py",
+      "run.py",
+      "cases.py"
+    ],
+    "dsh_extra_files": [
+      "dsh/agent.mts",
+      "dsh/bridge.py",
+      "dsh/package.json",
+      "dsh/restricted.sb",
+      "dsh/setup.sh"
+    ],
+    "python_direct_lines": {
+      "gateway.py": 269,
+      "trials.py": 322,
+      "run.py": 202,
+      "cases.py": 400
+    },
+    "dsh_extra_lines": {
+      "dsh/agent.mts": 165,
+      "dsh/bridge.py": 138,
+      "dsh/package.json": 33,
+      "dsh/restricted.sb": 11,
+      "dsh/setup.sh": 14
+    },
+    "dsh_dependency_count": 26,
+    "dsh_plugin_count": 9,
+    "python_direct_total_lines": 1193,
+    "dsh_extra_total_lines": 361,
+    "dsh_real_startup_ms": {
+      "n": 3,
+      "median": 140.2,
+      "min": 140.101,
+      "max": 146.29
+    }
+  }
+}

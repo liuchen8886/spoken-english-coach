@@ -1,0 +1,331 @@
+{
+  "mode": "f_preflight_only_no_call_no_model_no_audio",
+  "generated_at": "2026-12-20T10:33:26.099280+00:00",
+  "root": ".",
+  "plan": {
+    "sessions": [
+      {
+        "id": "F01",
+        "device": "手机",
+        "accounts": [
+          "甲"
+        ],
+        "minutes": 5,
+        "mode": "单路",
+        "scenario": "正常通话",
+        "special_requirements": [],
+        "requirements": [
+          "至少一次短停后继续",
+          "至少一次澄清",
+          "至少一次真实插话",
+          "至少三个完整接话回合",
+          "未被追问回答保留原声",
+          "同机核对实际播放帧与停播时刻"
+        ]
+      },
+      {
+        "id": "F02",
+        "device": "手机",
+        "accounts": [
+          "甲"
+        ],
+        "minutes": 8,
+        "mode": "单路",
+        "scenario": "到时上限（T03 前提）",
+        "special_requirements": [
+          "5 分钟后继续",
+          "缺必答信息直至预算归零",
+          "结束原因为到时，沟通结果为未达成"
+        ],
+        "requirements": [
+          "至少一次短停后继续",
+          "至少一次澄清",
+          "至少一次真实插话",
+          "至少三个完整接话回合",
+          "未被追问回答保留原声",
+          "同机核对实际播放帧与停播时刻"
+        ]
+      },
+      {
+        "id": "F03",
+        "device": "手机",
+        "accounts": [
+          "甲"
+        ],
+        "minutes": 5,
+        "mode": "双路并行",
+        "scenario": "与 F04 同时进行 5 分钟",
+        "special_requirements": [
+          "与 F04 同时进行",
+          "已提交短口答可等待，不挤掉进行中的对话"
+        ],
+        "requirements": [
+          "至少一次短停后继续",
+          "至少一次澄清",
+          "至少一次真实插话",
+          "至少三个完整接话回合",
+          "未被追问回答保留原声",
+          "同机核对实际播放帧与停播时刻"
+        ]
+      },
+      {
+        "id": "F04",
+        "device": "电脑",
+        "accounts": [
+          "乙"
+        ],
+        "minutes": 5,
+        "mode": "双路并行",
+        "scenario": "与 F03 同时进行 5 分钟",
+        "special_requirements": [
+          "与 F03 同时进行",
+          "已提交短口答可等待，不挤掉进行中的对话"
+        ],
+        "requirements": [
+          "至少一次短停后继续",
+          "至少一次澄清",
+          "至少一次真实插话",
+          "至少三个完整接话回合",
+          "未被追问回答保留原声",
+          "同机核对实际播放帧与停播时刻"
+        ]
+      },
+      {
+        "id": "F05",
+        "device": "手机",
+        "accounts": [
+          "甲"
+        ],
+        "minutes": 8,
+        "mode": "双路并行",
+        "scenario": "与 F06 同时进行 8 分钟",
+        "special_requirements": [
+          "与 F06 同时进行",
+          "到时上限独立结算"
+        ],
+        "requirements": [
+          "至少一次短停后继续",
+          "至少一次澄清",
+          "至少一次真实插话",
+          "至少三个完整接话回合",
+          "未被追问回答保留原声",
+          "同机核对实际播放帧与停播时刻"
+        ]
+      },
+      {
+        "id": "F06",
+        "device": "电脑",
+        "accounts": [
+          "乙"
+        ],
+        "minutes": 8,
+        "mode": "双路并行",
+        "scenario": "与 F05 同时进行 8 分钟",
+        "special_requirements": [
+          "与 F05 同时进行",
+          "到时上限独立结算"
+        ],
+        "requirements": [
+          "至少一次短停后继续",
+          "至少一次澄清",
+          "至少一次真实插话",
+          "至少三个完整接话回合",
+          "未被追问回答保留原声",
+          "同机核对实际播放帧与停播时刻"
+        ]
+      }
+    ],
+    "session_count": 6,
+    "call_minutes": 39,
+    "recovery_branches": [
+      {
+        "id": "T04-active-end",
+        "kind": "主动结束",
+        "expected": "保留已确认片段和原声，重开状态与已保存内容一致"
+      },
+      {
+        "id": "T04-network-drop",
+        "kind": "网络中断",
+        "expected": "保留有效片段，HTTP 可用时仍可查看记录并恢复"
+      },
+      {
+        "id": "T05-analysis-timeout",
+        "kind": "分析超时",
+        "expected": "作答只保存一次，只重试未完成分析，不在成功前改期"
+      },
+      {
+        "id": "T05-report-failure",
+        "kind": "报告失败",
+        "expected": "只重试报告，不追加对话或重复计入培训结果"
+      },
+      {
+        "id": "T05-unsafe-output",
+        "kind": "不安全输出",
+        "expected": "问题内容不播放、不进入评价，失败阶段可核对"
+      }
+    ],
+    "recovery_count": 5,
+    "observations": [
+      "speech_end_to_first_playback_ms",
+      "interruption_to_stop_playback_ms",
+      "confirm_to_first_short_sentence_ms",
+      "first_audio_chunk_ms",
+      "browser_first_playback_ms",
+      "submit_to_feedback_readable_ms",
+      "valid_audio_ranges",
+      "host_resources",
+      "model_usage_and_cost",
+      "duplicate_effects"
+    ]
+  },
+  "prerequisite_rows": [
+    {
+      "id": "production_web_runtime",
+      "required": "独立 Web 应用、后端 WebSocket、媒体入口和持久化任务代码",
+      "status": "missing",
+      "evidence": "仓库中只有设计原型，未发现独立 Web 运行产物（例如 prototype-mvp/index.html）"
+    },
+    {
+      "id": "https_origin",
+      "required": "现有 NAS 证书覆盖的 HTTPS 应用来源",
+      "status": "missing",
+      "evidence": "未提供已部署应用的 HTTPS 地址",
+      "target": null
+    },
+    {
+      "id": "wss_upgrade",
+      "required": "与应用同源、可升级的 WSS 入口",
+      "status": "missing",
+      "evidence": "未提供应用同源 WSS 地址",
+      "target": null
+    },
+    {
+      "id": "nas_runtime",
+      "required": "目标 NAS 的架构、内存、镜像、卷权限和 Docker 运行证据",
+      "status": "manual_not_completed",
+      "evidence": "仓库没有 NAS 配置或运行证据；本机 Docker daemon 不可用"
+    },
+    {
+      "id": "persistence_and_jobs",
+      "required": "数据库、迁移、后台作业领取和旧结果拒绝的真实实现",
+      "status": "missing",
+      "evidence": "未发现数据库、迁移或后台作业运行产物"
+    },
+    {
+      "id": "backup_restore",
+      "required": "数据库与媒体卷配套备份及隔离恢复证据",
+      "status": "missing",
+      "evidence": "未发现备份脚本或隔离恢复结果"
+    },
+    {
+      "id": "dual_account_auth",
+      "required": "甲乙两账号、会话校验和音频/记录越权检查",
+      "status": "missing",
+      "evidence": "未发现账号、登录或权限实现与测试账号证据"
+    },
+    {
+      "id": "media_capture_playback",
+      "required": "浏览器录音、原声入库、分段播放、实录波形与浏览器停播",
+      "status": "missing",
+      "evidence": "E 组只用 afplay 验证独立 TTS 播放，未接入浏览器通话与媒体库"
+    },
+    {
+      "id": "real_devices_network",
+      "required": "真实手机、电脑、实际网络和两人通话",
+      "status": "manual_not_completed",
+      "evidence": "本机浏览器存在=True；没有真实手机、双人通话或网络实测证据"
+    },
+    {
+      "id": "channel_combination",
+      "required": "识别、角色生成、合成、播放串成同一场通话",
+      "status": "partial",
+      "evidence": "B 组听悟、E 组真实 TTS、G 组文字链分别验证；尚未组合为 Web 通话"
+    },
+    {
+      "id": "real_material_admission",
+      "required": "允许真实语音、转写及派生材料进入实际文字模型的数据准入",
+      "status": "policy_blocked",
+      "evidence": "OPEN-019 仅允许 DeepSeek 官方 API 接收独立构造的虚构文本；完整 F 的真实转写不能送入该渠道"
+    },
+    {
+      "id": "recovery_evidence",
+      "required": "T04 两项和 T05 三项的真实中断及恢复记录",
+      "status": "missing",
+      "evidence": "实验 G3 仅验证应用侧虚拟作业恢复，尚未连接数据库、进程和 NAS 卷恢复"
+    },
+    {
+      "id": "experiment_definition",
+      "required": "6 场 39 分钟、5 个恢复分支和必测时延字段",
+      "status": "available",
+      "evidence": "矩阵、分支与观察字段已固化在本脚本中"
+    }
+  ],
+  "credentials": {
+    "file_exists": true,
+    "required_names": [
+      "deepseek.apikey",
+      "tingwu.appkey",
+      "ali_access_key_id",
+      "ali_access_key_secret",
+      "dashscope.apikey"
+    ],
+    "mode": "0o600",
+    "status": "missing",
+    "present": {
+      "deepseek.apikey": false,
+      "tingwu.appkey": false,
+      "ali_access_key_id": true,
+      "ali_access_key_secret": true,
+      "dashscope.apikey": false
+    },
+    "evidence": "只检查键名与是否存在，不读取或输出密钥值"
+  },
+  "local_tools": {
+    "binaries": {
+      "python3": true,
+      "node": true,
+      "ffmpeg": true,
+      "ffprobe": true,
+      "afplay": true,
+      "curl": true,
+      "openssl": true,
+      "docker": true
+    },
+    "browsers": {
+      "Google Chrome": true,
+      "Safari": true
+    },
+    "docker": {
+      "client": true,
+      "daemon": false
+    }
+  },
+  "runtime_artifacts": [],
+  "full_experiment": {
+    "status": "blocked",
+    "completed_sessions": 0,
+    "planned_sessions": 6,
+    "completed_call_minutes": 0,
+    "planned_call_minutes": 39,
+    "completed_recovery_branches": 0,
+    "planned_recovery_branches": 5,
+    "blocking_ids": [
+      "production_web_runtime",
+      "https_origin",
+      "wss_upgrade",
+      "nas_runtime",
+      "persistence_and_jobs",
+      "backup_restore",
+      "dual_account_auth",
+      "media_capture_playback",
+      "real_devices_network",
+      "channel_combination",
+      "real_material_admission",
+      "recovery_evidence"
+    ]
+  },
+  "boundary": {
+    "open019": "不向 DeepSeek 官方 API 发送真实语音、转写、真实经历、反馈、报告或派生材料",
+    "not_claimed": "本脚本不执行整场通话、不模拟真人、不代替真实模型或 NAS 验收"
+  }
+}

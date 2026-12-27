@@ -1,0 +1,64 @@
+{
+  "model": "qwen-audio-3.1-tts-flash",
+  "voice": "longanhuan_v3.1",
+  "region": "cn-beijing",
+  "format": "mp3",
+  "sample_rate": 24000,
+  "files": {
+    "cancel-partial": {
+      "duration_s": 0.384,
+      "bytes": 7771
+    },
+    "negative": {
+      "duration_s": 2.592,
+      "bytes": 51931
+    },
+    "normal": {
+      "duration_s": 2.28,
+      "bytes": 45691
+    },
+    "target-rate-0.8": {
+      "duration_s": 5.52,
+      "bytes": 110491
+    },
+    "target-rate-1.2": {
+      "duration_s": 3.384,
+      "bytes": 67771
+    },
+    "target": {
+      "duration_s": 4.032,
+      "bytes": 80731
+    },
+    "technical": {
+      "duration_s": 3.72,
+      "bytes": 74491
+    }
+  },
+  "playback_interruptions": [
+    {
+      "label": "early",
+      "requested_ms": 1000,
+      "observed_ms": 1012.149,
+      "returncode": -15
+    },
+    {
+      "label": "middle",
+      "requested_ms": 2000,
+      "observed_ms": 2006.069,
+      "returncode": -15
+    },
+    {
+      "label": "late",
+      "requested_ms": 3000,
+      "observed_ms": 3011.06,
+      "returncode": -15
+    }
+  ],
+  "service_cancel": {
+    "cancel_after_first_chunk": true,
+    "partial_duration_s": 0.384,
+    "partial_bytes": 7771,
+    "cancel_ms": 437.767,
+    "total_ms": 471.41
+  }
+}

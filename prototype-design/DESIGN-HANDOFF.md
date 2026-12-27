@@ -98,7 +98,6 @@ For responsive web exports, treat these as a modern breakpoint system for one ad
 - `context/source-context.md`
 - `DESIGN.md`
 - `examples/source/spec.md`
-- `spec.md`
 
 ## Coding checklist for AI tools
 1. Inspect `examples/source/index.html` and `DESIGN-MANIFEST.json` first and identify reusable components before coding.

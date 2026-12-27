@@ -1,0 +1,1450 @@
+{
+  "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+  "audio_bytes": 2922370,
+  "chunks": 914,
+  "events": [
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "TranscriptionStarted",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "75abb1ea312c44a49b45e86c08347eb2",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {},
+      "_at_ms": 480.911
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "993471e6c5f04cdbb17459305a2cdfa4",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 0,
+        "time": 300
+      },
+      "_at_ms": 2260.573
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "e21454134d334d5590eeb1bdf3f27166",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "7eff4a18c3774a22bb8e0748ceda6e63",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 650,
+            "text": "At ",
+            "endTime": 990
+          },
+          {
+            "startTime": 990,
+            "text": "the ",
+            "endTime": 1080
+          },
+          {
+            "startTime": 1080,
+            "text": "beginning",
+            "endTime": 1980,
+            "punc": ", "
+          },
+          {
+            "startTime": 2020,
+            "text": "the ",
+            "endTime": 2340
+          },
+          {
+            "startTime": 2340,
+            "text": "host ",
+            "endTime": 3120
+          },
+          {
+            "startTime": 3140,
+            "text": "gave ",
+            "endTime": 3630
+          },
+          {
+            "startTime": 3640,
+            "text": "a ",
+            "endTime": 4290
+          },
+          {
+            "startTime": 4800,
+            "text": "prologue ",
+            "endTime": 5460
+          },
+          {
+            "startTime": 5470,
+            "text": "of ",
+            "endTime": 5750
+          },
+          {
+            "startTime": 5750,
+            "text": "this ",
+            "endTime": 6230
+          },
+          {
+            "startTime": 6240,
+            "text": "episode",
+            "endTime": 7140,
+            "punc": ". "
+          }
+        ],
+        "index": 0,
+        "begin_time": 300,
+        "gender_score": 0.0,
+        "result": "At the beginning, the host gave a prologue of this episode. ",
+        "time": 7140,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 13770,
+          "words": [
+            {
+              "startTime": 8500,
+              "fixed": true,
+              "text": "It ",
+              "endTime": 8890
+            },
+            {
+              "startTime": 8910,
+              "text": "describes ",
+              "endTime": 9860
+            },
+            {
+              "startTime": 9980,
+              "text": "that ",
+              "endTime": 10510
+            },
+            {
+              "startTime": 10520,
+              "text": "there ",
+              "endTime": 11260
+            },
+            {
+              "startTime": 13030,
+              "text": "were ",
+              "endTime": 13190
+            },
+            {
+              "startTime": 13410,
+              "text": "a ",
+              "endTime": 13710
+            },
+            {
+              "startTime": 13710,
+              "text": "lot",
+              "endTime": 13770,
+              "punc": ". "
+            }
+          ],
+          "sentenceId": 1,
+          "index": 1,
+          "unfixedText": "",
+          "beginTime": 8500,
+          "text": "It describes that there were a lot. ",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 17639.963
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "d8eb3e681df0424bb062a691362a0fa7",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 1,
+        "time": 8500
+      },
+      "_at_ms": 18735.796
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "adc4fa82f5934a7d8f2adba94352196d",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "9accda296e8644e1ab7da33ef906a4f4",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 8500,
+            "text": "It ",
+            "endTime": 8890
+          },
+          {
+            "startTime": 8910,
+            "text": "describes ",
+            "endTime": 9860
+          },
+          {
+            "startTime": 9980,
+            "text": "that ",
+            "endTime": 10510
+          },
+          {
+            "startTime": 10520,
+            "text": "there ",
+            "endTime": 11260
+          },
+          {
+            "startTime": 13030,
+            "text": "were ",
+            "endTime": 13190
+          },
+          {
+            "startTime": 13410,
+            "text": "a ",
+            "endTime": 13710
+          },
+          {
+            "startTime": 13710,
+            "text": "lot",
+            "endTime": 13770,
+            "punc": ". "
+          }
+        ],
+        "index": 1,
+        "begin_time": 8500,
+        "gender_score": 0.0,
+        "result": "It describes that there were a lot. ",
+        "time": 13770,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 13770,
+          "words": [],
+          "sentenceId": 2,
+          "index": 2,
+          "unfixedText": "",
+          "beginTime": 13770,
+          "text": "",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 18736.281
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "74b70b5e703f425ba0f25179341e02c1",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 2,
+        "time": 17490
+      },
+      "_at_ms": 20143.831
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "86db3a2ef747433a90ca03c618b7fa24",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "75df002a4a224a88825147f6e3a47fea",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 17820,
+            "text": "Transport ",
+            "endTime": 18790
+          },
+          {
+            "startTime": 19660,
+            "text": "disruption ",
+            "endTime": 21280
+          },
+          {
+            "startTime": 21330,
+            "text": "nowadays ",
+            "endTime": 22250
+          },
+          {
+            "startTime": 22910,
+            "text": "and ",
+            "endTime": 23570
+          },
+          {
+            "startTime": 23580,
+            "text": "gave ",
+            "endTime": 23950
+          },
+          {
+            "startTime": 23950,
+            "text": "some ",
+            "endTime": 24400
+          },
+          {
+            "startTime": 25180,
+            "text": "situation ",
+            "endTime": 26160
+          },
+          {
+            "startTime": 26170,
+            "text": "and ",
+            "endTime": 26670
+          },
+          {
+            "startTime": 26680,
+            "text": "reasons ",
+            "endTime": 27340
+          },
+          {
+            "startTime": 27340,
+            "text": "for ",
+            "endTime": 27600
+          },
+          {
+            "startTime": 27600,
+            "text": "them",
+            "endTime": 28190,
+            "punc": ". "
+          },
+          {
+            "startTime": 28960,
+            "text": "And ",
+            "endTime": 29350
+          },
+          {
+            "startTime": 29350,
+            "text": "then ",
+            "endTime": 29730
+          },
+          {
+            "startTime": 30200,
+            "text": "the ",
+            "endTime": 30840
+          },
+          {
+            "startTime": 31650,
+            "text": "parallax ",
+            "endTime": 32400
+          },
+          {
+            "startTime": 33190,
+            "text": "got ",
+            "endTime": 33460
+          },
+          {
+            "startTime": 33470,
+            "text": "started",
+            "endTime": 34340,
+            "punc": ". "
+          },
+          {
+            "startTime": 34350,
+            "text": "The ",
+            "endTime": 34580
+          },
+          {
+            "startTime": 34580,
+            "text": "parague ",
+            "endTime": 34770
+          },
+          {
+            "startTime": 35150,
+            "text": "is ",
+            "endTime": 35350
+          },
+          {
+            "startTime": 35350,
+            "text": "between ",
+            "endTime": 35850
+          },
+          {
+            "startTime": 35850,
+            "text": "a ",
+            "endTime": 36230
+          },
+          {
+            "startTime": 36240,
+            "text": "woman ",
+            "endTime": 36710
+          },
+          {
+            "startTime": 37160,
+            "text": "and ",
+            "endTime": 37590
+          },
+          {
+            "startTime": 37590,
+            "text": "a ",
+            "endTime": 37640
+          },
+          {
+            "startTime": 37650,
+            "text": "man",
+            "endTime": 38140,
+            "punc": ". "
+          }
+        ],
+        "index": 2,
+        "begin_time": 17490,
+        "gender_score": 0.0,
+        "result": "Transport disruption nowadays and gave some situation and reasons for them. And then the parallax got started. The parague is between a woman and a man. ",
+        "time": 38140,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 45290,
+          "words": [
+            {
+              "startTime": 38540,
+              "fixed": true,
+              "text": "The ",
+              "endTime": 38810
+            },
+            {
+              "startTime": 38810,
+              "fixed": true,
+              "text": "woman ",
+              "endTime": 39160
+            },
+            {
+              "startTime": 39300,
+              "fixed": true,
+              "text": "is ",
+              "endTime": 39640
+            },
+            {
+              "startTime": 39650,
+              "fixed": true,
+              "text": "on ",
+              "endTime": 39890
+            },
+            {
+              "startTime": 39900,
+              "fixed": true,
+              "text": "her ",
+              "endTime": 40140
+            },
+            {
+              "startTime": 40140,
+              "fixed": true,
+              "text": "way ",
+              "endTime": 40480
+            },
+            {
+              "startTime": 40490,
+              "fixed": true,
+              "text": "going ",
+              "endTime": 40850
+            },
+            {
+              "startTime": 40850,
+              "text": "to ",
+              "endTime": 41490
+            },
+            {
+              "startTime": 41650,
+              "text": "the ",
+              "endTime": 41840
+            },
+            {
+              "startTime": 41840,
+              "text": "shops",
+              "endTime": 42640,
+              "punc": ", "
+            },
+            {
+              "startTime": 42740,
+              "text": "but ",
+              "endTime": 43430
+            },
+            {
+              "startTime": 43770,
+              "text": "the ",
+              "endTime": 44130
+            },
+            {
+              "startTime": 44150,
+              "text": "transport",
+              "endTime": 45290,
+              "punc": "? "
+            }
+          ],
+          "sentenceId": 3,
+          "index": 3,
+          "unfixedText": "",
+          "beginTime": 38540,
+          "text": "The woman is on her way going to the shops, but the transport? ",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 50443.135
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "d1910864d82145b18fb050626a722076",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 3,
+        "time": 38540
+      },
+      "_at_ms": 50599.44
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "eb6c034d9aed4451bd6096be874e96f8",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "0c2bac4a02064056ae24ad247db2905a",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 38540,
+            "text": "The ",
+            "endTime": 38810
+          },
+          {
+            "startTime": 38810,
+            "text": "woman ",
+            "endTime": 39160
+          },
+          {
+            "startTime": 39300,
+            "text": "is ",
+            "endTime": 39640
+          },
+          {
+            "startTime": 39650,
+            "text": "on ",
+            "endTime": 39890
+          },
+          {
+            "startTime": 39900,
+            "text": "her ",
+            "endTime": 40140
+          },
+          {
+            "startTime": 40140,
+            "text": "way ",
+            "endTime": 40480
+          },
+          {
+            "startTime": 40490,
+            "text": "going ",
+            "endTime": 40850
+          },
+          {
+            "startTime": 40850,
+            "text": "to ",
+            "endTime": 41490
+          },
+          {
+            "startTime": 41650,
+            "text": "the ",
+            "endTime": 41840
+          },
+          {
+            "startTime": 41840,
+            "text": "shops",
+            "endTime": 42640,
+            "punc": ", "
+          },
+          {
+            "startTime": 42740,
+            "text": "but ",
+            "endTime": 43430
+          },
+          {
+            "startTime": 43770,
+            "text": "the ",
+            "endTime": 44130
+          },
+          {
+            "startTime": 44150,
+            "text": "transport ",
+            "endTime": 45290
+          },
+          {
+            "startTime": 45400,
+            "text": "she ",
+            "endTime": 46170
+          },
+          {
+            "startTime": 46170,
+            "text": "planned ",
+            "endTime": 46820
+          },
+          {
+            "startTime": 46830,
+            "text": "to ",
+            "endTime": 47280
+          },
+          {
+            "startTime": 47290,
+            "text": "take ",
+            "endTime": 48030
+          },
+          {
+            "startTime": 49480,
+            "text": "was ",
+            "endTime": 50060
+          },
+          {
+            "startTime": 50210,
+            "text": "disrupted",
+            "endTime": 51480,
+            "punc": ". "
+          }
+        ],
+        "index": 3,
+        "begin_time": 38540,
+        "gender_score": 0.0,
+        "result": "The woman is on her way going to the shops, but the transport she planned to take was disrupted. ",
+        "time": 51480,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 57440,
+          "words": [
+            {
+              "startTime": 51690,
+              "fixed": true,
+              "text": "And ",
+              "endTime": 52020
+            },
+            {
+              "startTime": 52020,
+              "fixed": true,
+              "text": "then ",
+              "endTime": 52270
+            },
+            {
+              "startTime": 52270,
+              "fixed": true,
+              "text": "she ",
+              "endTime": 52850
+            },
+            {
+              "startTime": 53010,
+              "fixed": true,
+              "text": "asked ",
+              "endTime": 53570
+            },
+            {
+              "startTime": 53570,
+              "fixed": true,
+              "text": "the ",
+              "endTime": 53700
+            },
+            {
+              "startTime": 53700,
+              "fixed": true,
+              "text": "man ",
+              "endTime": 54110
+            },
+            {
+              "startTime": 54120,
+              "text": "for ",
+              "endTime": 54460
+            },
+            {
+              "startTime": 54460,
+              "text": "some ",
+              "endTime": 54720
+            },
+            {
+              "startTime": 54720,
+              "text": "advices ",
+              "endTime": 55580
+            },
+            {
+              "startTime": 56290,
+              "text": "and ",
+              "endTime": 56610
+            },
+            {
+              "startTime": 56610,
+              "text": "the ",
+              "endTime": 56710
+            },
+            {
+              "startTime": 56710,
+              "text": "man",
+              "endTime": 57440,
+              "punc": ". "
+            }
+          ],
+          "sentenceId": 4,
+          "index": 4,
+          "unfixedText": "",
+          "beginTime": 51690,
+          "text": "And then she asked the man for some advices and the man. ",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 62580.65
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "7c260988fb444dafa524bccf70b1c40a",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 4,
+        "time": 51690
+      },
+      "_at_ms": 63009.067
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "b43d20ad2a3945eea2804e20c8cef3d8",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "d7c1be2f34bb437da5e32f174e581f9c",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 51690,
+            "text": "And ",
+            "endTime": 52020
+          },
+          {
+            "startTime": 52020,
+            "text": "then ",
+            "endTime": 52270
+          },
+          {
+            "startTime": 52270,
+            "text": "she ",
+            "endTime": 52850
+          },
+          {
+            "startTime": 53010,
+            "text": "asked ",
+            "endTime": 53570
+          },
+          {
+            "startTime": 53570,
+            "text": "the ",
+            "endTime": 53700
+          },
+          {
+            "startTime": 53700,
+            "text": "man ",
+            "endTime": 54110
+          },
+          {
+            "startTime": 54120,
+            "text": "for ",
+            "endTime": 54460
+          },
+          {
+            "startTime": 54460,
+            "text": "some ",
+            "endTime": 54720
+          },
+          {
+            "startTime": 54720,
+            "text": "advices ",
+            "endTime": 55580
+          },
+          {
+            "startTime": 56290,
+            "text": "and ",
+            "endTime": 56610
+          },
+          {
+            "startTime": 56610,
+            "text": "the ",
+            "endTime": 56710
+          },
+          {
+            "startTime": 56710,
+            "text": "man ",
+            "endTime": 57440
+          },
+          {
+            "startTime": 58800,
+            "text": "gives ",
+            "endTime": 59300
+          },
+          {
+            "startTime": 59750,
+            "text": "a ",
+            "endTime": 59910
+          },
+          {
+            "startTime": 59910,
+            "text": "sorry ",
+            "endTime": 60320
+          },
+          {
+            "startTime": 60330,
+            "text": "correction",
+            "endTime": 60820,
+            "punc": ". "
+          },
+          {
+            "startTime": 60830,
+            "text": "And ",
+            "endTime": 61010
+          },
+          {
+            "startTime": 61010,
+            "text": "the ",
+            "endTime": 61090
+          },
+          {
+            "startTime": 61090,
+            "text": "man ",
+            "endTime": 61430
+          },
+          {
+            "startTime": 61430,
+            "text": "gave ",
+            "endTime": 62100
+          },
+          {
+            "startTime": 63380,
+            "text": "two ",
+            "endTime": 63830
+          },
+          {
+            "startTime": 63830,
+            "text": "options ",
+            "endTime": 64480
+          },
+          {
+            "startTime": 64480,
+            "text": "for ",
+            "endTime": 64710
+          },
+          {
+            "startTime": 64710,
+            "text": "her",
+            "endTime": 65240,
+            "punc": ". "
+          }
+        ],
+        "index": 4,
+        "begin_time": 51690,
+        "gender_score": 0.0,
+        "result": "And then she asked the man for some advices and the man gives a sorry correction. And the man gave two options for her. ",
+        "time": 65240,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 74980,
+          "words": [
+            {
+              "startTime": 65540,
+              "fixed": true,
+              "text": "The ",
+              "endTime": 65750
+            },
+            {
+              "startTime": 65750,
+              "fixed": true,
+              "text": "one ",
+              "endTime": 66030
+            },
+            {
+              "startTime": 66060,
+              "fixed": true,
+              "text": "is ",
+              "endTime": 66490
+            },
+            {
+              "startTime": 66500,
+              "fixed": true,
+              "text": "to ",
+              "endTime": 66780
+            },
+            {
+              "startTime": 66780,
+              "fixed": true,
+              "text": "take ",
+              "endTime": 67180
+            },
+            {
+              "startTime": 67180,
+              "fixed": true,
+              "text": "the ",
+              "endTime": 67760
+            },
+            {
+              "startTime": 67770,
+              "fixed": true,
+              "text": "express ",
+              "endTime": 68770
+            },
+            {
+              "startTime": 68780,
+              "fixed": true,
+              "text": "bus ",
+              "endTime": 69530
+            },
+            {
+              "startTime": 69600,
+              "fixed": true,
+              "text": "to ",
+              "endTime": 70260
+            },
+            {
+              "startTime": 71120,
+              "fixed": true,
+              "text": "a ",
+              "endTime": 71420
+            },
+            {
+              "startTime": 71430,
+              "fixed": true,
+              "text": "nearby ",
+              "endTime": 72060
+            },
+            {
+              "startTime": 72060,
+              "text": "station ",
+              "endTime": 72760
+            },
+            {
+              "startTime": 72770,
+              "text": "and ",
+              "endTime": 73070
+            },
+            {
+              "startTime": 73070,
+              "text": "then ",
+              "endTime": 73480
+            },
+            {
+              "startTime": 73540,
+              "text": "walk ",
+              "endTime": 74160
+            },
+            {
+              "startTime": 74170,
+              "text": "to ",
+              "endTime": 74500
+            },
+            {
+              "startTime": 74500,
+              "text": "the",
+              "endTime": 74980,
+              "punc": ". "
+            }
+          ],
+          "sentenceId": 5,
+          "index": 5,
+          "unfixedText": "",
+          "beginTime": 65540,
+          "text": "The one is to take the express bus to a nearby station and then walk to the. ",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 81624.574
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "d3f166a56ef242b9ba171e5e5e1c627b",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 5,
+        "time": 65540
+      },
+      "_at_ms": 81755.209
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "80cdcfa98ba046ada7cb6b4db83fb34e",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "828c0d8dc8ba4403a2921d888e046f6b",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 65540,
+            "text": "The ",
+            "endTime": 65750
+          },
+          {
+            "startTime": 65750,
+            "text": "one ",
+            "endTime": 66030
+          },
+          {
+            "startTime": 66060,
+            "text": "is ",
+            "endTime": 66490
+          },
+          {
+            "startTime": 66500,
+            "text": "to ",
+            "endTime": 66780
+          },
+          {
+            "startTime": 66780,
+            "text": "take ",
+            "endTime": 67180
+          },
+          {
+            "startTime": 67180,
+            "text": "the ",
+            "endTime": 67760
+          },
+          {
+            "startTime": 67770,
+            "text": "express ",
+            "endTime": 68770
+          },
+          {
+            "startTime": 68780,
+            "text": "bus ",
+            "endTime": 69530
+          },
+          {
+            "startTime": 69600,
+            "text": "to ",
+            "endTime": 70260
+          },
+          {
+            "startTime": 71120,
+            "text": "a ",
+            "endTime": 71420
+          },
+          {
+            "startTime": 71430,
+            "text": "nearby ",
+            "endTime": 72060
+          },
+          {
+            "startTime": 72060,
+            "text": "station ",
+            "endTime": 72760
+          },
+          {
+            "startTime": 72770,
+            "text": "and ",
+            "endTime": 73070
+          },
+          {
+            "startTime": 73070,
+            "text": "then ",
+            "endTime": 73480
+          },
+          {
+            "startTime": 73540,
+            "text": "walk ",
+            "endTime": 74160
+          },
+          {
+            "startTime": 74170,
+            "text": "to ",
+            "endTime": 74500
+          },
+          {
+            "startTime": 74500,
+            "text": "the ",
+            "endTime": 74980
+          },
+          {
+            "startTime": 75920,
+            "text": "destination ",
+            "endTime": 77150
+          },
+          {
+            "startTime": 77520,
+            "text": "from ",
+            "endTime": 78120
+          },
+          {
+            "startTime": 78120,
+            "text": "there",
+            "endTime": 78740,
+            "punc": ". "
+          }
+        ],
+        "index": 5,
+        "begin_time": 65540,
+        "gender_score": 0.0,
+        "result": "The one is to take the express bus to a nearby station and then walk to the destination from there. ",
+        "time": 78740,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 88010,
+          "words": [
+            {
+              "startTime": 79540,
+              "fixed": true,
+              "text": "And ",
+              "endTime": 79740
+            },
+            {
+              "startTime": 79740,
+              "fixed": true,
+              "text": "the ",
+              "endTime": 79940
+            },
+            {
+              "startTime": 79950,
+              "fixed": true,
+              "text": "second ",
+              "endTime": 80340
+            },
+            {
+              "startTime": 80340,
+              "fixed": true,
+              "text": "one ",
+              "endTime": 80620
+            },
+            {
+              "startTime": 80640,
+              "fixed": true,
+              "text": "is ",
+              "endTime": 81130
+            },
+            {
+              "startTime": 81140,
+              "fixed": true,
+              "text": "to ",
+              "endTime": 81820
+            },
+            {
+              "startTime": 82340,
+              "fixed": true,
+              "text": "take ",
+              "endTime": 82800
+            },
+            {
+              "startTime": 82800,
+              "fixed": true,
+              "text": "the ",
+              "endTime": 83320
+            },
+            {
+              "startTime": 83470,
+              "fixed": true,
+              "text": "replacement ",
+              "endTime": 84220
+            },
+            {
+              "startTime": 84220,
+              "fixed": true,
+              "text": "bus",
+              "endTime": 85120,
+              "punc": ", "
+            },
+            {
+              "startTime": 85140,
+              "text": "which ",
+              "endTime": 85450
+            },
+            {
+              "startTime": 85450,
+              "text": "can ",
+              "endTime": 85630
+            },
+            {
+              "startTime": 85850,
+              "text": "stop ",
+              "endTime": 86580
+            },
+            {
+              "startTime": 86640,
+              "text": "at ",
+              "endTime": 86820
+            },
+            {
+              "startTime": 86830,
+              "text": "all ",
+              "endTime": 87060
+            },
+            {
+              "startTime": 87060,
+              "text": "stations",
+              "endTime": 88010,
+              "punc": ". "
+            }
+          ],
+          "sentenceId": 6,
+          "index": 6,
+          "unfixedText": "",
+          "beginTime": 79540,
+          "text": "And the second one is to take the replacement bus, which can stop at all stations. ",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 94373.98
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceBegin",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "d7309a4ae4cd4d10b12ed2877df515c9",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "index": 6,
+        "time": 79540
+      },
+      "_at_ms": 95177.752
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "SentenceEnd",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "0e9e0faee3bf4ca1aebba30929989035",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {
+        "gender": "",
+        "sentence_id": "f536af954f6c465b96fe6fb60c273ffa",
+        "audio_extra_info": "",
+        "confidence": 0.0,
+        "words": [
+          {
+            "startTime": 79540,
+            "text": "And ",
+            "endTime": 79740
+          },
+          {
+            "startTime": 79740,
+            "text": "the ",
+            "endTime": 79940
+          },
+          {
+            "startTime": 79950,
+            "text": "second ",
+            "endTime": 80340
+          },
+          {
+            "startTime": 80340,
+            "text": "one ",
+            "endTime": 80620
+          },
+          {
+            "startTime": 80640,
+            "text": "is ",
+            "endTime": 81130
+          },
+          {
+            "startTime": 81140,
+            "text": "to ",
+            "endTime": 81820
+          },
+          {
+            "startTime": 82340,
+            "text": "take ",
+            "endTime": 82800
+          },
+          {
+            "startTime": 82800,
+            "text": "the ",
+            "endTime": 83320
+          },
+          {
+            "startTime": 83470,
+            "text": "replacement ",
+            "endTime": 84220
+          },
+          {
+            "startTime": 84220,
+            "text": "bus",
+            "endTime": 85120,
+            "punc": ", "
+          },
+          {
+            "startTime": 85140,
+            "text": "which ",
+            "endTime": 85450
+          },
+          {
+            "startTime": 85450,
+            "text": "can ",
+            "endTime": 85630
+          },
+          {
+            "startTime": 85850,
+            "text": "stop ",
+            "endTime": 86580
+          },
+          {
+            "startTime": 86640,
+            "text": "at ",
+            "endTime": 86820
+          },
+          {
+            "startTime": 86830,
+            "text": "all ",
+            "endTime": 87060
+          },
+          {
+            "startTime": 87060,
+            "text": "stations",
+            "endTime": 88010,
+            "punc": ". "
+          }
+        ],
+        "index": 6,
+        "begin_time": 79540,
+        "gender_score": 0.0,
+        "result": "And the second one is to take the replacement bus, which can stop at all stations. ",
+        "time": 88010,
+        "fixed_result": "",
+        "unfixed_result": "",
+        "status": 0,
+        "stash_result": {
+          "currentTime": 88010,
+          "words": [],
+          "sentenceId": 7,
+          "index": 7,
+          "unfixedText": "",
+          "beginTime": 88010,
+          "text": "",
+          "fixedText": ""
+        }
+      },
+      "_at_ms": 95179.142
+    },
+    {
+      "header": {
+        "nls_task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "task_key": "spoken-english-coach-b7",
+        "namespace": "SpeechTranscriber",
+        "name": "TranscriptionCompleted",
+        "task_id": "77509df245fe4889bf05c40e1cc10e7d",
+        "message_id": "f985e50fff2647e19ba9d2d46fff2ede",
+        "status_text": "Success.",
+        "status": 20000000
+      },
+      "payload": {},
+      "_at_ms": 95585.279
+    },
+    {
+      "local_error": "fin=1 opcode=8 data=b'\\x03\\xe8'"
+    }
+  ],
+  "stop": {
+    "Code": "0",
+    "Data": {
+      "TaskId": "77509df245fe4889bf05c40e1cc10e7d",
+      "TaskKey": "spoken-english-coach-b7",
+      "TaskStatus": "COMPLETED"
+    },
+    "Message": "success",
+    "RequestId": "01A292CA-059C-5C25-8133-93B940334EAF"
+  },
+  "final": {
+    "Code": "0",
+    "Data": {
+      "TaskId": "77509df245fe4889bf05c40e1cc10e7d",
+      "TaskKey": "spoken-english-coach-b7",
+      "TaskStatus": "COMPLETED"
+    },
+    "Message": "success",
+    "RequestId": "01A292CA-0601-5FD8-90B3-4C329C2D124D"
+  }
+}

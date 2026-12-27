@@ -1,0 +1,217 @@
+{
+  "at": "2026-12-19T08:08:58.957283+00:00",
+  "mode": "in-memory fixture",
+  "files": {
+    "package-lock.json": "620d657e89970c91638564b657da33451f2c155fe18c455c0bd2241c55d9a892",
+    "agent.mts": "4e041ddcecc90be7ee589048ac1384d7e897f34681d4ad3c1bd073bfa0c4ee70",
+    "bridge.py": "4b749cc10589c2b9d15a46b810628ca6a134934dafa6369a0a9cf8d320e23670",
+    "restricted.sb": "e9a5091cc05f728b12e211a9725dd92f9463fbb8022c3f2eb1e5a31310c0dfb9",
+    "smoke.py": "9e5854d676991014952b63c5be616b37d5f32c39ee84e9b75082e9f8bc7d65df"
+  },
+  "runs": [
+    {
+      "case": "ordinary",
+      "status": "ok",
+      "exchanges": 1,
+      "deltas": 2,
+      "stats": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 101.81,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 108.851,
+        "calls": 1,
+        "frames": 2,
+        "events": 12,
+        "registry": {
+          "scope": true,
+          "sessionData": true,
+          "typertPending": 2,
+          "persistence": false
+        },
+        "exit_code": 0,
+        "reaped_ms": 115.927,
+        "temp_items": 0,
+        "cleaned": true
+      }
+    },
+    {
+      "case": "drift",
+      "status": "IsolationError",
+      "exchanges": 0,
+      "deltas": 0,
+      "stats": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 102.712,
+        "exit_code": -9,
+        "reaped_ms": 111.903,
+        "temp_items": 0,
+        "cleaned": true
+      }
+    },
+    {
+      "case": "cancel",
+      "status": "InterruptedError",
+      "exchanges": 1,
+      "deltas": 1,
+      "stats": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 102.504,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 109.468,
+        "exit_code": -9,
+        "reaped_ms": 112.103,
+        "temp_items": 0,
+        "cleaned": true
+      }
+    },
+    {
+      "case": "timeout",
+      "status": "TimeoutError",
+      "exchanges": 1,
+      "deltas": 0,
+      "stats": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 101.552,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 108.784,
+        "exit_code": -9,
+        "reaped_ms": 110.686,
+        "temp_items": 0,
+        "cleaned": true
+      }
+    },
+    {
+      "case": "tool",
+      "status": "IsolationError",
+      "exchanges": 1,
+      "deltas": 0,
+      "stats": {
+        "plugins": [
+          "LlmRuntime",
+          "SessionStore",
+          "PersistedSessionDataService",
+          "SessionProjectionRegistry",
+          "SystemPrompt",
+          "ToolsService",
+          "native-tool-registry",
+          "AgentRegistry",
+          "AgentLoop"
+        ],
+        "probes": {
+          "read": "EPERM",
+          "write": "EPERM",
+          "connect": "EPERM"
+        },
+        "node": "v24.22.3",
+        "providers": [
+          "coach-gate"
+        ],
+        "startup_ms": 102.764,
+        "loop": true,
+        "tools": 0,
+        "parity": true,
+        "ready_ms": 110.093,
+        "exit_code": -9,
+        "reaped_ms": 113.212,
+        "temp_items": 0,
+        "cleaned": true
+      }
+    },
+    {
+      "case": "wrong_model",
+      "status": "IsolationError",
+      "exchanges": 0,
+      "deltas": 0,
+      "stats": {}
+    },
+    {
+      "case": "extra_field",
+      "status": "IsolationError",
+      "exchanges": 0,
+      "deltas": 0,
+      "stats": {}
+    }
+  ]
+}

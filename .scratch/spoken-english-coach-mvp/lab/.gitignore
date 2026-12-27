@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+live-*/
+!live-20261219T132106875523Z/
+live-20261219T132106875523Z/*
+!live-20261219T132106875523Z/attempts.jsonl
+!live-20261219T132106875523Z/controls.json
+node_modules/
